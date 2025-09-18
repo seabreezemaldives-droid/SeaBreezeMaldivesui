@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="css/bootstrap.min.css" rel="stylesheet"> 
+    <link href="css/seabreeze.css" rel="stylesheet">
+    <link href="font-awesome/css/all.min.css" rel="stylesheet">
+    <script src="js/jquery.min.js"></script>
+    <title>Payment History</title>
+  
+ 
+</head>
+
+ 
+<body>
+
+        <!-- PRELOADER -->
+        <div class="js-preloader" id="preloader">
+            <div class="preloader-inner">
+              <div class="wave-loader">
+                <div class="wave wave1"></div>
+                <div class="wave wave2"></div>
+                <div class="wave wave3"></div>
+                <div class="brand">Sea Breeze Maldives</div>
+              </div>
+            </div>
+          </div>          
+        <!-- PRELOADER -->
+
+        <!-- HEADER  -->
+         
+    <header class="header" id="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <img src="images/logo.png" alt="Company Logo">
+            </a>
+            
+            <nav>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="mytrips.html" class="nav-link">My Bookings</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="myprofile.html" class="nav-link">Profile</a>
+                    </li> 
+                    <li class="nav-item">
+                        <a href="paymenthistory.html" class="nav-link">Payments</a>
+                    </li>
+                    <a href="index.html" class="cta-button">Logout </a>
+                </ul>
+                
+               
+            </nav>
+            
+            <div class="mobile-toggle" id="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu">
+        <ul class="mobile-menu-list">
+            <li class="mobile-menu-item">
+                <a href="index.html" class="mobile-menu-link active">Home</a>
+            </li>
+            <li class="mobile-menu-item">
+                <a href="mytrips.html" class="mobile-menu-link">My Bookings</a>
+            </li>
+            <li class="mobile-menu-item">
+                <a href="myprofile.html" class="mobile-menu-link">Profile</a>
+            </li> 
+            <li class="mobile-menu-item">
+                <a href="paymenthistory.html" class="mobile-menu-link">Payments</a>
+            </li>
+        </ul>
+        <div class="mobile-cta">
+            <a href="index.html" class="cta-button" style="display: block; text-align: center; margin-left: 0;">Logout</a>
+        </div>
+    </div>
+ 
+         <!-- END HEADER  -->
+
+ 
+ 
+
+<main class="seabreeze-content">
+ 
+    <div class="messg-container">
+        <!-- Header -->
+        <div class="messg-header">
+            <div class="container">
+                <div class="d-flex align-items-center justify-content-between">
+                    <div>
+                        <h4 class="mb-0">
+                            <i class="fas fa-compass me-2"></i>
+                            TravelChat Support
+                        </h4>
+                        <small>Customer Service Team<span class="messg-online-status"></span></small>
+                    </div>
+                    <div>
+                        <button class="btn btn-light btn-sm me-2">
+                            <i class="fas fa-phone"></i>
+                        </button>
+                        <button class="btn btn-light btn-sm">
+                            <i class="fas fa-video"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <section class="container my-4">
+            <div class="ph-profile-card p-4">
+                <div class="row align-items-center">
+                    <div class="col">
+                        <div class="card trip-card position-relative">
+                            <div class="status-badge status-confirmed">Confirmed</div>
+                            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=400&h=200&fit=crop" 
+                                 class="trip-image" alt="Luxury Resort">
+                            <div class="card-body">
+                                <div class="d-flex align-items-center mb-2">
+                                    <span class="trip-type-icon"><i class="fas fa-hotel"></i></span>
+                                    <h5 class="card-title mb-0">Luxury Beach Resort</h5>
+                                </div>
+                                <p class="text-muted mb-2">
+                                    <i class="fas fa-map-marker-alt me-1"></i>Maldives, Indian Ocean
+                                </p>
+                                <div class="trip-details">
+                                    <div class="date-range">
+                                        <i class="fas fa-calendar me-2"></i>Dec 15, 2025 - Dec 22, 2025
+                                    </div>
+                                    <p class="mb-2 mt-2">
+                                        <small class="text-muted">Booking ID: WL2025001</small>
+                                    </p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price-tag">$3,500</span>
+                                        <small class="text-muted">7 days, 6 nights</small>
+                                    </div>
+                                </div>
+                                <div class="d-flex flex-wrap gap-2 mt-3">
+                                    <button class="btn btn-primary btn-sm">
+                                        <i class="fas fa-file-alt me-1"></i>View Voucher
+                                    </button>
+                                    <button class="btn btn-outline-primary btn-sm">
+                                        <i class="fas fa-edit me-1"></i>Modify
+                                    </button>
+                                    <button class="btn btn-outline-danger btn-sm">
+                                        <i class="fas fa-times me-1"></i>Cancel
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                 
+                </div>
+            </div>
+        </section>
+
+        <!-- Chat Container -->
+        <div class="messg-chat-container">
+            <!-- Chat Area -->
+            <div class="messg-chat-area" id="messgChatArea">
+                <!-- Sample Messages -->
+                <div class="messg-message messg-message-received">
+                    <div class="messg-bubble messg-bubble-received">
+                        <div>Welcome to TravelChat! 🌍 How can we help you plan your perfect adventure today?</div>
+                        <div class="messg-timestamp">10:30 AM</div>
+                        <div class="messg-actions">
+                            <button class="messg-action-btn" onclick="replyToMessage(this)">
+                                <i class="fas fa-reply"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="messg-message messg-message-sent">
+                    <div class="messg-bubble messg-bubble-sent">
+                        <div>Hi! I'm looking for travel packages to Southeast Asia for next month.</div>
+                        <div class="messg-timestamp">10:32 AM</div>
+                        <div class="messg-actions">
+                            <button class="messg-action-btn" onclick="editMessage(this)">
+                                <i class="fas fa-edit"></i>
+                            </button>
+                            <button class="messg-action-btn" onclick="replyToMessage(this)">
+                                <i class="fas fa-reply"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="messg-message messg-message-received">
+                    <div class="messg-bubble messg-bubble-received">
+                        <div>Great choice! ✈️ We have amazing packages for Thailand, Vietnam, and Malaysia. What's your budget range and preferred duration?</div>
+                        <div class="messg-timestamp">10:33 AM</div>
+                        <div class="messg-actions">
+                            <button class="messg-action-btn" onclick="replyToMessage(this)">
+                                <i class="fas fa-reply"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                   <!-- Sample Messages -->
+                   <div class="messg-message messg-message-received">
+                    <div class="messg-bubble messg-bubble-received">
+                        <div>Welcome to TravelChat! 🌍 How can we help you plan your perfect adventure today?</div>
+                        <div class="messg-timestamp">10:30 AM</div>
+                        <div class="messg-actions">
+                            <button class="messg-action-btn" onclick="replyToMessage(this)">
+                                <i class="fas fa-reply"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="messg-message messg-message-sent">
+                    <div class="messg-bubble messg-bubble-sent">
+                        <div>Hi! I'm looking for travel packages to Southeast Asia for next month.</div>
+                        <div class="messg-timestamp">10:32 AM</div>
+                        <div class="messg-actions">
+                            <button class="messg-action-btn" onclick="editMessage(this)">
+                                <i class="fas fa-edit"></i>
+                            </button>
+                            <button class="messg-action-btn" onclick="replyToMessage(this)">
+                                <i class="fas fa-reply"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="messg-message messg-message-received">
+                    <div class="messg-bubble messg-bubble-received">
+                        <div>Great choice! ✈️ We have amazing packages for Thailand, Vietnam, and Malaysia. What's your budget range and preferred duration?</div>
+                        <div class="messg-timestamp">10:33 AM</div>
+                        <div class="messg-actions">
+                            <button class="messg-action-btn" onclick="replyToMessage(this)">
+                                <i class="fas fa-reply"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                   <!-- Sample Messages -->
+                   <div class="messg-message messg-message-received">
+                    <div class="messg-bubble messg-bubble-received">
+                        <div>Welcome to TravelChat! 🌍 How can we help you plan your perfect adventure today?</div>
+                        <div class="messg-timestamp">10:30 AM</div>
+                        <div class="messg-actions">
+                            <button class="messg-action-btn" onclick="replyToMessage(this)">
+                                <i class="fas fa-reply"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="messg-message messg-message-sent">
+                    <div class="messg-bubble messg-bubble-sent">
+                        <div>Hi! I'm looking for travel packages to Southeast Asia for next month.</div>
+                        <div class="messg-timestamp">10:32 AM</div>
+                        <div class="messg-actions">
+                            <button class="messg-action-btn" onclick="editMessage(this)">
+                                <i class="fas fa-edit"></i>
+                            </button>
+                            <button class="messg-action-btn" onclick="replyToMessage(this)">
+                                <i class="fas fa-reply"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="messg-message messg-message-received">
+                    <div class="messg-bubble messg-bubble-received">
+                        <div>Great choice! ✈️ We have amazing packages for Thailand, Vietnam, and Malaysia. What's your budget range and preferred duration?</div>
+                        <div class="messg-timestamp">10:33 AM</div>
+                        <div class="messg-actions">
+                            <button class="messg-action-btn" onclick="replyToMessage(this)">
+                                <i class="fas fa-reply"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+                   <!-- Sample Messages -->
+                   <div class="messg-message messg-message-received">
+                    <div class="messg-bubble messg-bubble-received">
+                        <div>Welcome to TravelChat! 🌍 How can we help you plan your perfect adventure today?</div>
+                        <div class="messg-timestamp">10:30 AM</div>
+                        <div class="messg-actions">
+                            <button class="messg-action-btn" onclick="replyToMessage(this)">
+                                <i class="fas fa-reply"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="messg-message messg-message-sent">
+                    <div class="messg-bubble messg-bubble-sent">
+                        <div>Hi! I'm looking for travel packages to Southeast Asia for next month.</div>
+                        <div class="messg-timestamp">10:32 AM</div>
+                        <div class="messg-actions">
+                            <button class="messg-action-btn" onclick="editMessage(this)">
+                                <i class="fas fa-edit"></i>
+                            </button>
+                            <button class="messg-action-btn" onclick="replyToMessage(this)">
+                                <i class="fas fa-reply"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="messg-message messg-message-received">
+                    <div class="messg-bubble messg-bubble-received">
+                        <div>Great choice! ✈️ We have amazing packages for Thailand, Vietnam, and Malaysia. What's your budget range and preferred duration?</div>
+                        <div class="messg-timestamp">10:33 AM</div>
+                        <div class="messg-actions">
+                            <button class="messg-action-btn" onclick="replyToMessage(this)">
+                                <i class="fas fa-reply"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Typing Indicator -->
+            <div class="messg-typing-indicator" id="messgTypingIndicator">
+                <span>Travel agent is typing</span>
+                <div class="messg-dot"></div>
+                <div class="messg-dot"></div>
+                <div class="messg-dot"></div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="messg-input-area">
+                <div id="messgReplyIndicator" style="display: none;">
+                    <div class="messg-reply-indicator">
+                        <small>Replying to: <span id="messgReplyText"></span></small>
+                        <button onclick="cancelReply()" style="float: right; background: none; border: none; color: inherit;">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="messg-input-group">
+                    <button class="messg-file-btn" onclick="document.getElementById('messgFileInput').click()">
+                        <i class="fas fa-paperclip"></i>
+                    </button>
+                    <button class="messg-file-btn" onclick="document.getElementById('messgImageInput').click()">
+                        <i class="fas fa-camera"></i>
+                    </button>
+                    <textarea 
+                        class="messg-text-input" 
+                        id="messgTextInput" 
+                        placeholder="Type your message..."
+                        rows="1"></textarea>
+                    <button class="messg-send-btn" onclick="sendMessage()">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+                <input type="file" id="messgFileInput" class="messg-file-input" accept="*/*" onchange="handleFileUpload(this)">
+                <input type="file" id="messgImageInput" class="messg-file-input" accept="image/*" onchange="handleImageUpload(this)">
+            </div>
+        </div>
+    </div>
+ 
+    <script>
+        let messgReplyingTo = null;
+        let messgEditingMessage = null;
+
+        // Auto-resize textarea
+        document.getElementById('messgTextInput').addEventListener('input', function() {
+            this.style.height = 'auto';
+            this.style.height = (this.scrollHeight) + 'px';
+        });
+
+        // Send message on Enter
+        document.getElementById('messgTextInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault();
+                sendMessage();
+            }
+        });
+
+        function sendMessage() {
+            const input = document.getElementById('messgTextInput');
+            const text = input.value.trim();
+            
+            if (!text) return;
+
+            const chatArea = document.getElementById('messgChatArea');
+            const timestamp = new Date().toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
+            
+            let messageHTML = `
+                <div class="messg-message messg-message-sent">
+                    <div class="messg-bubble messg-bubble-sent">
+            `;
+
+            if (messgReplyingTo) {
+                messageHTML += `
+                    <div class="messg-reply-indicator">
+                        Replying to: ${messgReplyingTo}
+                    </div>
+                `;
+            }
+
+            messageHTML += `
+                        <div>${text}</div>
+                        <div class="messg-timestamp">${timestamp}</div>
+                        <div class="messg-actions">
+                            <button class="messg-action-btn" onclick="editMessage(this)">
+                                <i class="fas fa-edit"></i>
+                            </button>
+                            <button class="messg-action-btn" onclick="replyToMessage(this)">
+                                <i class="fas fa-reply"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            chatArea.innerHTML += messageHTML;
+            input.value = '';
+            input.style.height = 'auto';
+            
+            cancelReply();
+            scrollToBottom();
+            
+            // Show typing indicator
+            setTimeout(() => {
+                document.getElementById('messgTypingIndicator').style.display = 'flex';
+                scrollToBottom();
+            }, 500);
+
+            // Hide typing indicator and send auto-reply
+            setTimeout(() => {
+                document.getElementById('messgTypingIndicator').style.display = 'none';
+                sendAutoReply();
+            }, 2000);
+        }
+
+        function sendAutoReply() {
+            const chatArea = document.getElementById('messgChatArea');
+            const timestamp = new Date().toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
+            
+            const replies = [
+                "Thank you for your message! Let me check our available options for you. 🔍",
+                "I understand your requirements. Let me find the best travel packages for your dates! ✈️",
+                "Great! I'll prepare some customized recommendations based on your preferences. 🌴",
+                "Perfect! Let me gather some exclusive deals for your destination. 🎯"
+            ];
+            
+            const randomReply = replies[Math.floor(Math.random() * replies.length)];
+            
+            const messageHTML = `
+                <div class="messg-message messg-message-received">
+                    <div class="messg-bubble messg-bubble-received">
+                        <div>${randomReply}</div>
+                        <div class="messg-timestamp">${timestamp}</div>
+                        <div class="messg-actions">
+                            <button class="messg-action-btn" onclick="replyToMessage(this)">
+                                <i class="fas fa-reply"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+            
+            chatArea.innerHTML += messageHTML;
+            scrollToBottom();
+        }
+
+        function editMessage(button) {
+            const bubble = button.closest('.messg-bubble');
+            const textDiv = bubble.querySelector('div:first-child');
+            const originalText = textDiv.textContent;
+            
+            if (messgEditingMessage) {
+                cancelEdit();
+            }
+            
+            messgEditingMessage = {
+                element: textDiv,
+                originalText: originalText
+            };
+            
+            textDiv.innerHTML = `
+                <input type="text" class="messg-edit-input" value="${originalText}">
+                <div style="margin-top: 0.5rem;">
+                    <button class="btn btn-sm btn-success me-2" onclick="saveEdit()">Save</button>
+                    <button class="btn btn-sm btn-secondary" onclick="cancelEdit()">Cancel</button>
+                </div>
+            `;
+            
+            bubble.querySelector('.messg-edit-input').focus();
+        }
+
+        function saveEdit() {
+            if (!messgEditingMessage) return;
+            
+            const input = messgEditingMessage.element.querySelector('.messg-edit-input');
+            const newText = input.value.trim();
+            
+            if (newText) {
+                messgEditingMessage.element.innerHTML = newText;
+            } else {
+                messgEditingMessage.element.innerHTML = messgEditingMessage.originalText;
+            }
+            
+            messgEditingMessage = null;
+        }
+
+        function cancelEdit() {
+            if (!messgEditingMessage) return;
+            
+            messgEditingMessage.element.innerHTML = messgEditingMessage.originalText;
+            messgEditingMessage = null;
+        }
+
+        function replyToMessage(button) {
+            const bubble = button.closest('.messg-bubble');
+            const textDiv = bubble.querySelector('div:first-child');
+            const replyText = textDiv.textContent;
+            
+            messgReplyingTo = replyText.length > 50 ? replyText.substring(0, 50) + '...' : replyText;
+            
+            document.getElementById('messgReplyIndicator').style.display = 'block';
+            document.getElementById('messgReplyText').textContent = messgReplyingTo;
+            document.getElementById('messgTextInput').focus();
+        }
+
+        function cancelReply() {
+            messgReplyingTo = null;
+            document.getElementById('messgReplyIndicator').style.display = 'none';
+        }
+
+        function handleImageUpload(input) {
+            const file = input.files[0];
+            if (!file) return;
+            
+            if (!file.type.startsWith('image/')) {
+                alert('Please select an image file.');
+                return;
+            }
+            
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const chatArea = document.getElementById('messgChatArea');
+                const timestamp = new Date().toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
+                
+                const messageHTML = `
+                    <div class="messg-message messg-message-sent">
+                        <div class="messg-bubble messg-bubble-sent">
+                            <div>📷 Image</div>
+                            <img src="${e.target.result}" alt="Uploaded image" class="messg-image-preview" onclick="openImageModal(this.src)">
+                            <div class="messg-timestamp">${timestamp}</div>
+                            <div class="messg-actions">
+                                <button class="messg-action-btn" onclick="replyToMessage(this)">
+                                    <i class="fas fa-reply"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                
+                chatArea.innerHTML += messageHTML;
+                scrollToBottom();
+            };
+            reader.readAsDataURL(file);
+            input.value = '';
+        }
+
+        function handleFileUpload(input) {
+            const file = input.files[0];
+            if (!file) return;
+            
+            const chatArea = document.getElementById('messgChatArea');
+            const timestamp = new Date().toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
+            const fileIcon = getFileIcon(file.type);
+            
+            const messageHTML = `
+                <div class="messg-message messg-message-sent">
+                    <div class="messg-bubble messg-bubble-sent">
+                        <div>
+                            <i class="fas ${fileIcon} me-2"></i>
+                            ${file.name}
+                            <br><small>${formatFileSize(file.size)}</small>
+                        </div>
+                        <div class="messg-timestamp">${timestamp}</div>
+                        <div class="messg-actions">
+                            <button class="messg-action-btn" onclick="replyToMessage(this)">
+                                <i class="fas fa-reply"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+            
+            chatArea.innerHTML += messageHTML;
+            scrollToBottom();
+            input.value = '';
+        }
+
+        function getFileIcon(fileType) {
+            if (fileType.includes('pdf')) return 'fa-file-pdf';
+            if (fileType.includes('word')) return 'fa-file-word';
+            if (fileType.includes('excel') || fileType.includes('spreadsheet')) return 'fa-file-excel';
+            if (fileType.includes('image')) return 'fa-file-image';
+            if (fileType.includes('video')) return 'fa-file-video';
+            if (fileType.includes('audio')) return 'fa-file-audio';
+            return 'fa-file';
+        }
+
+        function formatFileSize(bytes) {
+            if (bytes === 0) return '0 Bytes';
+            const k = 1024;
+            const sizes = ['Bytes', 'KB', 'MB', 'GB'];
+            const i = Math.floor(Math.log(bytes) / Math.log(k));
+            return parseFloat((bytes / Math.pow(k, i)).toFixed(2)) + ' ' + sizes[i];
+        }
+
+        function openImageModal(src) {
+            const modal = `
+                <div class="modal fade" id="messgImageModal" tabindex="-1">
+                    <div class="modal-dialog modal-lg">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title">Image Preview</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                            </div>
+                            <div class="modal-body text-center">
+                                <img src="${src}" class="img-fluid">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+            
+            document.body.insertAdjacentHTML('beforeend', modal);
+            const modalElement = new bootstrap.Modal(document.getElementById('messgImageModal'));
+            modalElement.show();
+            
+            document.getElementById('messgImageModal').addEventListener('hidden.bs.modal', function() {
+                this.remove();
+            });
+        }
+
+        function scrollToBottom() {
+            const chatArea = document.getElementById('messgChatArea');
+            chatArea.scrollTop = chatArea.scrollHeight;
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            scrollToBottom();
+        });
+    </script>
+  
+
+</main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- FOOTER  -->
+<footer class="footer">
+    <div class="footer-wave"></div>
+    <div class="footer-container">
+        <div class="footer-content">
+            <div class="footer-section company-info">
+                <div class="logo">Sea Breeze Maldives</div>
+                <p>Discover the ultimate tropical paradise in the heart of the Maldives. Experience pristine beaches, crystal-clear waters, and world-class hospitality that will create memories to last a lifetime.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                    <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                    <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                    <a href="#" class="social-link" aria-label="YouTube">📺</a>
+                    <a href="#" class="social-link" aria-label="TripAdvisor">✈️</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Accommodations</a></li>
+                    <li><a href="#">Activities</a></li>
+                    <li><a href="#">Dining</a></li>
+                    <li><a href="#">Special Offers</a></li>
+                    <li><a href="#">Gallery</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Spa & Wellness</a></li>
+                    <li><a href="#">Water Sports</a></li>
+                    <li><a href="#">Island Excursions</a></li>
+                    <li><a href="#">Diving Center</a></li>
+                    <li><a href="#">Wedding Packages</a></li>
+                    <li><a href="#">Conference Facilities</a></li>
+                    <li><a href="#">Airport Transfers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Get in Touch</h3>
+                <div class="contact-item">
+                    <span class="icon">📍</span>
+                    <span>North Male Atoll<br>Maldives, 20026</span>
+                </div>
+                <div class="contact-item">
+                    <span class="icon">📞</span>
+                    <span>+960 664-0101</span>
+                </div>
+                <div class="contact-item">
+                    <span class="icon">✉️</span>
+                    <span>info@seabreeze.mv</span>
+                </div>
+                
+                <h3 style="margin-top: 30px; font-size: 16px;">Newsletter</h3>
+                <p style="color: rgba(255,255,255,0.8); font-size: 14px; margin-bottom: 15px;">Subscribe for exclusive offers</p>
+                <form class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Your email address" required>
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <div class="copyright">
+                    Copyright © 2025 <a href="#">Sea Breeze Maldives</a> Company. All rights reserved.
+                </div>
+                <ul class="footer-bottom-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                    <li><a href="#">Sitemap</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer>
+
+ <!-- END FOOTER  -->
+
+
+
+
+
+ 
+
+</body>
+<script src="js/seabreeze.js"></script>
+<script src="bootstrap/bootstrap.bundle.min.js"></script>
+
+<script>
+    // Fade out the preloader when the page is fully loaded
+    window.addEventListener('load', function () {
+      // small delay to show the animation; adjust or remove if you like
+      setTimeout(function(){
+        var el = document.getElementById('preloader');
+        if (el) el.classList.add('loaded');
+      }, 400);
+    });
+  </script>
+</html>

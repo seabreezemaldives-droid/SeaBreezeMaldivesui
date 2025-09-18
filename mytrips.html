@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="css/bootstrap.min.css" rel="stylesheet"> 
+    <link href="css/seabreeze.css" rel="stylesheet">
+    <link href="font-awesome/css/all.min.css" rel="stylesheet">
+    <script src="js/jquery.min.js"></script>
+    <title>Payment History</title>
+  
+ 
+</head>
+
+ 
+<body>
+
+        <!-- PRELOADER -->
+        <div class="js-preloader" id="preloader">
+            <div class="preloader-inner">
+              <div class="wave-loader">
+                <div class="wave wave1"></div>
+                <div class="wave wave2"></div>
+                <div class="wave wave3"></div>
+                <div class="brand">Sea Breeze Maldives</div>
+              </div>
+            </div>
+          </div>          
+        <!-- PRELOADER -->
+
+        <!-- HEADER  -->
+         
+    <header class="header" id="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <img src="images/logo.png" alt="Company Logo">
+            </a>
+            
+            <nav>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="mytrips.html" class="nav-link">My Bookings</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="myprofile.html" class="nav-link">Profile</a>
+                    </li> 
+                    <li class="nav-item">
+                        <a href="paymenthistory.html" class="nav-link">Payments</a>
+                    </li>
+                    <a href="index.html" class="cta-button">Logout </a>
+                </ul>
+                
+               
+            </nav>
+            
+            <div class="mobile-toggle" id="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu">
+        <ul class="mobile-menu-list">
+            <li class="mobile-menu-item">
+                <a href="index.html" class="mobile-menu-link active">Home</a>
+            </li>
+            <li class="mobile-menu-item">
+                <a href="mytrips.html" class="mobile-menu-link">My Bookings</a>
+            </li>
+            <li class="mobile-menu-item">
+                <a href="myprofile.html" class="mobile-menu-link">Profile</a>
+            </li> 
+            <li class="mobile-menu-item">
+                <a href="paymenthistory.html" class="mobile-menu-link">Payments</a>
+            </li>
+        </ul>
+        <div class="mobile-cta">
+            <a href="index.html" class="cta-button" style="display: block; text-align: center; margin-left: 0;">Logout</a>
+        </div>
+    </div>
+ 
+         <!-- END HEADER  -->
+
+ 
+ 
+
+<main class="seabreeze-content">
+
+ 
+     <!-- Header Section -->
+     <section class="ph-header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <h1 class="fw-bold mb-2" id="ph-header-title">Payment History & Invoices</h1>
+                    <p class="mb-0 opacity-75" id="ph-header-subtitle">Manage your travel expenses and download receipts</p>
+                </div>
+                <div class="col-md-4 text-md-end">
+                    <i class="fas fa-credit-card fa-3x opacity-75" id="ph-header-icon"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Card -->
+    <section class="container my-4">
+        <div class="ph-profile-card p-4">
+            <div class="row align-items-center">
+                <div class="col-auto">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%230e7490'/%3E%3Ctext x='50' y='58' text-anchor='middle' fill='white' font-size='36' font-family='Arial'%3EJD%3C/text%3E%3C/svg%3E" alt="Profile" class="ph-avatar" id="ph-profile-avatar">
+                </div>
+                <div class="col">
+                    <h3 class="mb-1 fw-bold" id="ph-profile-name">John Doe</h3>
+                    <p class="text-muted mb-2" id="ph-profile-email">john.doe@email.com</p>
+                    <span class="badge bg-success" id="ph-profile-status">Premium Member</span>
+                </div>
+                <div class="col-auto">
+                    <button class="btn ph-btn-outline btn-sm" id="ph-edit-profile-btn">
+                        <i class="fas fa-edit me-1"></i>Edit Profile
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ 
+        <!-- Statistics Cards -->
+        <div class="container mb-4">
+            <div class="row">
+                <div class="col-md-3 col-6">
+                    <div class="mt-stats-card">
+                        <div class="mt-stats-number">12</div>
+                        <div class="text-muted">Total Trips</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="mt-stats-card">
+                        <div class="mt-stats-number">3</div>
+                        <div class="text-muted">Upcoming</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="mt-stats-card">
+                        <div class="mt-stats-number">8</div>
+                        <div class="text-muted">Countries Visited</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="mt-stats-card">
+                        <div class="mt-stats-number">24</div>
+                        <div class="text-muted">Cities Explored</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+        <div class="container">
+            <!-- Navigation Tabs -->
+            <ul class="nav nav-pills justify-content-center mb-4" id="pills-tab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="upcoming-tab" data-bs-toggle="pill" data-bs-target="#upcoming" 
+                            type="button" role="tab">
+                        <i class="fas fa-calendar-alt me-2"></i>Upcoming Trips
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="past-tab" data-bs-toggle="pill" data-bs-target="#past" 
+                            type="button" role="tab">
+                        <i class="fas fa-history me-2"></i>Past Trips
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="cancelled-tab" data-bs-toggle="pill" data-bs-target="#cancelled" 
+                            type="button" role="tab">
+                        <i class="fas fa-times-circle me-2"></i>Cancelled
+                    </button>
+                </li>
+            </ul>
+    
+            <!-- Tab Content -->
+            <div class="tab-content" id="pills-tabContent">
+                <!-- Upcoming Trips -->
+                <div class="tab-pane fade show active" id="upcoming" role="tabpanel">
+                    <div class="row">
+                        <!-- Trip Card 1 -->
+                        <div class="col-lg-6">
+                            <div class="card trip-card position-relative">
+                                <div class="status-badge status-confirmed">Confirmed</div>
+                                <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=400&h=200&fit=crop" 
+                                     class="trip-image" alt="Luxury Resort">
+                                <div class="card-body">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <span class="trip-type-icon"><i class="fas fa-hotel"></i></span>
+                                        <h5 class="card-title mb-0">Luxury Beach Resort</h5>
+                                    </div>
+                                    <p class="text-muted mb-2">
+                                        <i class="fas fa-map-marker-alt me-1"></i>Maldives, Indian Ocean
+                                    </p>
+                                    <div class="trip-details">
+                                        <div class="date-range">
+                                            <i class="fas fa-calendar me-2"></i>Dec 15, 2025 - Dec 22, 2025
+                                        </div>
+                                        <p class="mb-2 mt-2">
+                                            <small class="text-muted">Booking ID: WL2025001</small>
+                                        </p>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <span class="price-tag">$3,500</span>
+                                            <small class="text-muted">7 days, 6 nights</small>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex flex-wrap gap-2 mt-3">
+                                        <button class="btn btn-primary btn-sm">
+                                            <i class="fas fa-file-alt me-1"></i>View Voucher
+                                        </button>
+                                        <button class="btn btn-outline-primary btn-sm">
+                                            <i class="fas fa-edit me-1"></i>Modify
+                                        </button>
+                                        <button class="btn btn-outline-danger btn-sm">
+                                            <i class="fas fa-times me-1"></i>Cancel
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+    
+                        <!-- Trip Card 2 -->
+                        <div class="col-lg-6">
+                            <div class="card trip-card position-relative">
+                                <div class="status-badge status-pending">Pending</div>
+                                <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=400&h=200&fit=crop" 
+                                     class="trip-image" alt="Safari Adventure">
+                                <div class="card-body">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <span class="trip-type-icon"><i class="fas fa-binoculars"></i></span>
+                                        <h5 class="card-title mb-0">African Safari Adventure</h5>
+                                    </div>
+                                    <p class="text-muted mb-2">
+                                        <i class="fas fa-map-marker-alt me-1"></i>Serengeti, Tanzania
+                                    </p>
+                                    <div class="trip-details">
+                                        <div class="date-range">
+                                            <i class="fas fa-calendar me-2"></i>Jan 10, 2026 - Jan 17, 2026
+                                        </div>
+                                        <p class="mb-2 mt-2">
+                                            <small class="text-muted">Booking ID: WL2025002</small>
+                                        </p>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <span class="price-tag">$4,200</span>
+                                            <small class="text-muted">7 days, 6 nights</small>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex flex-wrap gap-2 mt-3">
+                                        <button class="btn btn-primary btn-sm" disabled>
+                                            <i class="fas fa-clock me-1"></i>Awaiting Confirmation
+                                        </button>
+                                        <button class="btn btn-outline-primary btn-sm">
+                                            <i class="fas fa-edit me-1"></i>Modify
+                                        </button>
+                                        <button class="btn btn-outline-danger btn-sm">
+                                            <i class="fas fa-times me-1"></i>Cancel
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+    
+                        <!-- Trip Card 3 -->
+                        <div class="col-lg-6">
+                            <div class="card trip-card position-relative">
+                                <div class="status-badge status-confirmed">Confirmed</div>
+                                <img src="https://images.unsplash.com/photo-1571501679680-de32f1e7aad4?w=400&h=200&fit=crop" 
+                                     class="trip-image" alt="Day Excursion">
+                                <div class="card-body">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <span class="trip-type-icon"><i class="fas fa-mountain"></i></span>
+                                        <h5 class="card-title mb-0">Mountain Hiking Excursion</h5>
+                                    </div>
+                                    <p class="text-muted mb-2">
+                                        <i class="fas fa-map-marker-alt me-1"></i>Swiss Alps, Switzerland
+                                    </p>
+                                    <div class="trip-details">
+                                        <div class="date-range">
+                                            <i class="fas fa-calendar me-2"></i>Nov 28, 2025
+                                        </div>
+                                        <p class="mb-2 mt-2">
+                                            <small class="text-muted">Booking ID: WL2025003</small>
+                                        </p>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <span class="price-tag">$180</span>
+                                            <small class="text-muted">Day trip</small>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex flex-wrap gap-2 mt-3">
+                                        <button class="btn btn-primary btn-sm">
+                                            <i class="fas fa-file-alt me-1"></i>View Voucher
+                                        </button>
+                                        <button class="btn btn-outline-primary btn-sm">
+                                            <i class="fas fa-edit me-1"></i>Modify
+                                        </button>
+                                        <button class="btn btn-outline-danger btn-sm">
+                                            <i class="fas fa-times me-1"></i>Cancel
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    
+                <!-- Past Trips -->
+                <div class="tab-pane fade" id="past" role="tabpanel">
+                    <div class="row">
+                        <!-- Past Trip 1 -->
+                        <div class="col-lg-6">
+                            <div class="card trip-card position-relative">
+                                <div class="status-badge status-confirmed">Completed</div>
+                                <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&h=200&fit=crop" 
+                                     class="trip-image" alt="Tokyo Hotel">
+                                <div class="card-body">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <span class="trip-type-icon"><i class="fas fa-building"></i></span>
+                                        <h5 class="card-title mb-0">Tokyo City Break</h5>
+                                    </div>
+                                    <p class="text-muted mb-2">
+                                        <i class="fas fa-map-marker-alt me-1"></i>Tokyo, Japan
+                                    </p>
+                                    <div class="trip-details">
+                                        <div class="date-range">
+                                            <i class="fas fa-calendar me-2"></i>Sep 5, 2025 - Sep 12, 2025
+                                        </div>
+                                        <p class="mb-2 mt-2">
+                                            <small class="text-muted">Booking ID: WL2024015</small>
+                                        </p>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <span class="price-tag">$2,800</span>
+                                            <small class="text-muted">7 days, 6 nights</small>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex flex-wrap gap-2 mt-3">
+                                        <button class="btn btn-primary btn-sm">
+                                            <i class="fas fa-eye me-1"></i>View Details
+                                        </button>
+                                        <button class="btn btn-outline-primary btn-sm">
+                                            <i class="fas fa-star me-1"></i>Leave Review
+                                        </button>
+                                        <button class="btn btn-outline-primary btn-sm">
+                                            <i class="fas fa-redo me-1"></i>Book Again
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+    
+                        <!-- Past Trip 2 -->
+                        <div class="col-lg-6">
+                            <div class="card trip-card position-relative">
+                                <div class="status-badge status-confirmed">Completed</div>
+                                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=200&fit=crop" 
+                                     class="trip-image" alt="European Tour">
+                                <div class="card-body">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <span class="trip-type-icon"><i class="fas fa-route"></i></span>
+                                        <h5 class="card-title mb-0">European Grand Tour</h5>
+                                    </div>
+                                    <p class="text-muted mb-2">
+                                        <i class="fas fa-map-marker-alt me-1"></i>Multiple Cities, Europe
+                                    </p>
+                                    <div class="trip-details">
+                                        <div class="date-range">
+                                            <i class="fas fa-calendar me-2"></i>Jun 15, 2025 - Jun 30, 2025
+                                        </div>
+                                        <p class="mb-2 mt-2">
+                                            <small class="text-muted">Booking ID: WL2024012</small>
+                                        </p>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <span class="price-tag">$5,500</span>
+                                            <small class="text-muted">15 days, 14 nights</small>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex flex-wrap gap-2 mt-3">
+                                        <button class="btn btn-primary btn-sm">
+                                            <i class="fas fa-eye me-1"></i>View Details
+                                        </button>
+                                        <button class="btn btn-outline-primary btn-sm">
+                                            <i class="fas fa-star me-1"></i>Leave Review
+                                        </button>
+                                        <button class="btn btn-outline-primary btn-sm">
+                                            <i class="fas fa-redo me-1"></i>Book Again
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    
+                <!-- Cancelled Trips -->
+                <div class="tab-pane fade" id="cancelled" role="tabpanel">
+                    <div class="empty-state">
+                        <i class="fas fa-times-circle"></i>
+                        <h3>No Cancelled Trips</h3>
+                        <p>You haven't cancelled any trips. That's great!</p>
+                        <button class="btn btn-primary">
+                            <i class="fas fa-search me-2"></i>Explore New Destinations
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+        <!-- Footer Spacing -->
+        <div style="height: 60px;"></div>
+     
+        <script>
+            // Add interactive functionality
+            document.addEventListener('DOMContentLoaded', function() {
+                // Initialize tooltips
+                var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+                var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+                    return new bootstrap.Tooltip(tooltipTriggerEl);
+                });
+    
+                // Add click handlers for action buttons
+                document.querySelectorAll('.btn').forEach(button => {
+                    button.addEventListener('click', function(e) {
+                        if (this.textContent.includes('Cancel')) {
+                            e.preventDefault();
+                            if (confirm('Are you sure you want to cancel this booking?')) {
+                                alert('Booking cancellation initiated. You will receive a confirmation email shortly.');
+                            }
+                        } else if (this.textContent.includes('Modify')) {
+                            e.preventDefault();
+                            alert('Redirecting to modification page...');
+                        } else if (this.textContent.includes('View Voucher') || this.textContent.includes('View Details')) {
+                            e.preventDefault();
+                            alert('Opening voucher/details in new window...');
+                        } else if (this.textContent.includes('Leave Review')) {
+                            e.preventDefault();
+                            alert('Opening review form...');
+                        } else if (this.textContent.includes('Book Again')) {
+                            e.preventDefault();
+                            alert('Redirecting to booking page with pre-filled details...');
+                        }
+                    });
+                });
+    
+                // Add animation to cards on scroll
+                const observerOptions = {
+                    threshold: 0.1,
+                    rootMargin: '0px 0px -50px 0px'
+                };
+    
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.style.opacity = '1';
+                            entry.target.style.transform = 'translateY(0)';
+                        }
+                    });
+                }, observerOptions);
+    
+                document.querySelectorAll('.trip-card').forEach(card => {
+                    card.style.opacity = '0';
+                    card.style.transform = 'translateY(20px)';
+                    card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                    observer.observe(card);
+                });
+            });
+        </script>
+
+
+
+
+
+
+</main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- FOOTER  -->
+<footer class="footer">
+    <div class="footer-wave"></div>
+    <div class="footer-container">
+        <div class="footer-content">
+            <div class="footer-section company-info">
+                <div class="logo">Sea Breeze Maldives</div>
+                <p>Discover the ultimate tropical paradise in the heart of the Maldives. Experience pristine beaches, crystal-clear waters, and world-class hospitality that will create memories to last a lifetime.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                    <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                    <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                    <a href="#" class="social-link" aria-label="YouTube">📺</a>
+                    <a href="#" class="social-link" aria-label="TripAdvisor">✈️</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Accommodations</a></li>
+                    <li><a href="#">Activities</a></li>
+                    <li><a href="#">Dining</a></li>
+                    <li><a href="#">Special Offers</a></li>
+                    <li><a href="#">Gallery</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Spa & Wellness</a></li>
+                    <li><a href="#">Water Sports</a></li>
+                    <li><a href="#">Island Excursions</a></li>
+                    <li><a href="#">Diving Center</a></li>
+                    <li><a href="#">Wedding Packages</a></li>
+                    <li><a href="#">Conference Facilities</a></li>
+                    <li><a href="#">Airport Transfers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Get in Touch</h3>
+                <div class="contact-item">
+                    <span class="icon">📍</span>
+                    <span>North Male Atoll<br>Maldives, 20026</span>
+                </div>
+                <div class="contact-item">
+                    <span class="icon">📞</span>
+                    <span>+960 664-0101</span>
+                </div>
+                <div class="contact-item">
+                    <span class="icon">✉️</span>
+                    <span>info@seabreeze.mv</span>
+                </div>
+                
+                <h3 style="margin-top: 30px; font-size: 16px;">Newsletter</h3>
+                <p style="color: rgba(255,255,255,0.8); font-size: 14px; margin-bottom: 15px;">Subscribe for exclusive offers</p>
+                <form class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Your email address" required>
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <div class="copyright">
+                    Copyright © 2025 <a href="#">Sea Breeze Maldives</a> Company. All rights reserved.
+                </div>
+                <ul class="footer-bottom-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                    <li><a href="#">Sitemap</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer>
+
+ <!-- END FOOTER  -->
+
+
+
+
+
+ 
+
+</body>
+<script src="js/seabreeze.js"></script>
+<script src="bootstrap/bootstrap.bundle.min.js"></script>
+
+<script>
+    // Fade out the preloader when the page is fully loaded
+    window.addEventListener('load', function () {
+      // small delay to show the animation; adjust or remove if you like
+      setTimeout(function(){
+        var el = document.getElementById('preloader');
+        if (el) el.classList.add('loaded');
+      }, 400);
+    });
+  </script>
+</html>

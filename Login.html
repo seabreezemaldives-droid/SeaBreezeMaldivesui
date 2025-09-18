@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="css/bootstrap.min.css" rel="stylesheet"> 
+    <link href="css/seabreeze.css" rel="stylesheet">
+    <link href="font-awesome/css/all.min.css" rel="stylesheet">
+    <script src="js/jquery.min.js"></script>
+    <title>Sea Breeze Maldives</title>
+  
+ 
+</head>
+
+
+ 
+<body>
+
+        <!-- PRELOADER -->
+        <div class="js-preloader" id="preloader">
+            <div class="preloader-inner">
+              <div class="wave-loader">
+                <div class="wave wave1"></div>
+                <div class="wave wave2"></div>
+                <div class="wave wave3"></div>
+                <div class="brand">Sea Breeze Maldives</div>
+              </div>
+            </div>
+          </div>          
+        <!-- PRELOADER -->
+
+        <!-- HEADER  -->
+         
+        <header class="header" id="header">
+            <div class="header-container">
+                <a href="#" class="logo">
+                    <img src="images/logo.png" alt="Company Logo">
+                </a>
+                
+                <nav>
+                    <ul class="nav-menu">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link active">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="aboutus.html" class="nav-link">About</a>
+                        </li>
+                        <!-- <li class="nav-item">
+                            <a href="#" class="nav-link">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#" class="nav-link">Portfolio</a>
+                        </li> -->
+                        <li class="nav-item">
+                            <a href="contactus.html" class="nav-link">Contact</a>
+                        </li>
+                        <a href="Login.html" class="cta-button">Sign In </a>
+                    </ul>
+                    
+                   
+                </nav>
+                
+                <div class="mobile-toggle" id="mobile-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </header>
+    
+        <div class="mobile-menu" id="mobile-menu">
+            <ul class="mobile-menu-list">
+                <li class="mobile-menu-item">
+                    <a href="index.html" class="mobile-menu-link active">Home</a>
+                </li>
+                <li class="mobile-menu-item">
+                    <a href="aboutus.html" class="mobile-menu-link">About</a>
+                </li>
+                <!-- <li class="mobile-menu-item">
+                    <a href="aboutus.html" class="mobile-menu-link">Services</a>
+                </li> -->
+                <!-- <li class="mobile-menu-item">
+                    <a href="#" class="mobile-menu-link">Portfolio</a>
+                </li> -->
+                <li class="mobile-menu-item">
+                    <a href="contactus.html" class="mobile-menu-link">Contact</a>
+                </li>
+            </ul>
+            <div class="mobile-cta">
+                <a href="login.html" class="cta-button" style="display: block; text-align: center; margin-left: 0;">Sign In</a>
+            </div>
+        </div>
+     
+             <!-- END HEADER  -->
+ 
+
+<main class="seabreeze-content">
+
+ 
+
+ 
+        <div class="row">
+            <div class="reguser-container">
+                <div class="reguser-card">
+                    <!-- Header -->
+                    <div class="reguser-header">
+                        <h2 id="reguserHeaderTitle">Welcome Back</h2>
+                        <p id="reguserHeaderSubtitle">Sign in to your account</p>
+                    </div>
+        
+                    <!-- Tabs -->
+                    <div class="reguser-tabs">
+                        <button class="reguser-tab active" id="reguserLoginTab" onclick="showLoginForm()">
+                            <i class="fas fa-sign-in-alt me-2"></i>Login
+                        </button>
+                        <button class="reguser-tab" id="reguserRegisterTab" onclick="showRegisterForm()">
+                            <i class="fas fa-user-plus me-2"></i>Register
+                        </button>
+                    </div>
+        
+                    <!-- Form Container -->
+                    <div class="reguser-form-container">
+                        <!-- Login Form -->
+                        <div id="reguserLoginForm" class="reguser-form-section active">
+                            <form id="reguserLoginFormSubmit">
+                                <div class="reguser-form-group">
+                                    <label class="reguser-label" for="reguserLoginEmail">Email Address</label>
+                                    <div class="reguser-input-group">
+                                        <i class="reguser-input-icon fas fa-envelope"></i>
+                                        <input 
+                                            type="email" 
+                                            id="reguserLoginEmail" 
+                                            class="reguser-input reguser-input-with-icon" 
+                                            placeholder="Enter your email"
+                                            required
+                                        >
+                                    </div>
+                                </div>
+        
+                                <div class="reguser-form-group">
+                                    <label class="reguser-label" for="reguserLoginPassword">Password</label>
+                                    <div class="reguser-input-group">
+                                        <i class="reguser-input-icon fas fa-lock"></i>
+                                        <input 
+                                            type="password" 
+                                            id="reguserLoginPassword" 
+                                            class="reguser-input reguser-input-with-icon" 
+                                            placeholder="Enter your password"
+                                            required
+                                        >
+                                        <i class="reguser-password-toggle fas fa-eye" onclick="togglePassword('reguserLoginPassword', this)"></i>
+                                    </div>
+                                </div>
+        
+                                <!-- <button type="submit" class="reguser-btn-primary">
+                                    <i class="fas fa-sign-in-alt me-2"></i>Sign In
+                                </button> -->
+                                <a href="mytrips.html" class="reguser-btn-primary">
+                                    <i class="fas fa-sign-in-alt me-2"></i>Sign In
+                                </a>
+        
+                                <a href="#" class="reguser-forgot-link">Forgot your password?</a>
+                            </form>
+        
+                            <!-- Social Login -->
+                            <div class="reguser-social-section">
+                                <div class="reguser-divider">
+                                    <span>Or continue with</span>
+                                </div>
+                                <div class="text-center">
+                                    <a href="#" class="reguser-social-btn reguser-google" title="Sign in with Google">
+                                        <i class="fab fa-google"></i>
+                                    </a>
+                                    <a href="#" class="reguser-social-btn reguser-facebook" title="Sign in with Facebook">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="reguser-social-btn reguser-instagram" title="Sign in with Instagram">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+        
+                        <!-- Registration Form -->
+                        <div id="reguserRegisterForm" class="reguser-form-section">
+                            <form id="reguserRegisterFormSubmit">
+                                <div class="reguser-form-group">
+                                    <label class="reguser-label" for="reguserRegFullName">Full Name</label>
+                                    <div class="reguser-input-group">
+                                        <i class="reguser-input-icon fas fa-user"></i>
+                                        <input 
+                                            type="text" 
+                                            id="reguserRegFullName" 
+                                            class="reguser-input reguser-input-with-icon" 
+                                            placeholder="Enter your full name"
+                                            required
+                                        >
+                                    </div>
+                                </div>
+        
+                                <div class="reguser-row">
+                                    <div class="reguser-col">
+                                        <div class="reguser-form-group">
+                                            <label class="reguser-label" for="reguserRegGender">Gender</label>
+                                            <select id="reguserRegGender" class="reguser-select" required>
+                                                <option value="">Select gender</option>
+                                                <option value="male">Male</option>
+                                                <option value="female">Female</option>
+                                                <option value="other">Other</option>
+                                                <option value="prefer-not-to-say">Prefer not to say</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="reguser-col">
+                                        <div class="reguser-form-group">
+                                            <label class="reguser-label" for="reguserRegCountry">Country</label>
+                                            <select id="reguserRegCountry" class="reguser-select" required>
+                                                <option value="">Select country</option>
+                                                <option value="US">United States</option>
+                                                <option value="CA">Canada</option>
+                                                <option value="UK">United Kingdom</option>
+                                                <option value="AU">Australia</option>
+                                                <option value="DE">Germany</option>
+                                                <option value="FR">France</option>
+                                                <option value="IT">Italy</option>
+                                                <option value="ES">Spain</option>
+                                                <option value="JP">Japan</option>
+                                                <option value="CN">China</option>
+                                                <option value="IN">India</option>
+                                                <option value="BR">Brazil</option>
+                                                <option value="MX">Mexico</option>
+                                                <option value="other">Other</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+        
+                                <div class="reguser-form-group">
+                                    <label class="reguser-label" for="reguserRegCity">City</label>
+                                    <div class="reguser-input-group">
+                                        <i class="reguser-input-icon fas fa-map-marker-alt"></i>
+                                        <input 
+                                            type="text" 
+                                            id="reguserRegCity" 
+                                            class="reguser-input reguser-input-with-icon" 
+                                            placeholder="Enter your city"
+                                            required
+                                        >
+                                    </div>
+                                </div>
+        
+                                <div class="reguser-form-group">
+                                    <label class="reguser-label" for="reguserRegEmail">Email Address</label>
+                                    <div class="reguser-input-group">
+                                        <i class="reguser-input-icon fas fa-envelope"></i>
+                                        <input 
+                                            type="email" 
+                                            id="reguserRegEmail" 
+                                            class="reguser-input reguser-input-with-icon" 
+                                            placeholder="Enter your email"
+                                            required
+                                        >
+                                    </div>
+                                </div>
+        
+                                <div class="reguser-form-group">
+                                    <label class="reguser-label" for="reguserRegContact">Contact Number</label>
+                                    <div class="reguser-input-group">
+                                        <i class="reguser-input-icon fas fa-phone"></i>
+                                        <input 
+                                            type="tel" 
+                                            id="reguserRegContact" 
+                                            class="reguser-input reguser-input-with-icon" 
+                                            placeholder="Enter your contact number"
+                                            required
+                                        >
+                                    </div>
+                                </div>
+        
+                                <div class="reguser-form-group">
+                                    <label class="reguser-label" for="reguserRegPassword">Password</label>
+                                    <div class="reguser-input-group">
+                                        <i class="reguser-input-icon fas fa-lock"></i>
+                                        <input 
+                                            type="password" 
+                                            id="reguserRegPassword" 
+                                            class="reguser-input reguser-input-with-icon" 
+                                            placeholder="Create a password"
+                                            required
+                                        >
+                                        <i class="reguser-password-toggle fas fa-eye" onclick="togglePassword('reguserRegPassword', this)"></i>
+                                    </div>
+                                </div>
+        
+                                <div class="reguser-checkbox-group">
+                                    <input type="checkbox" id="reguserRegTerms" class="reguser-checkbox" required>
+                                    <label for="reguserRegTerms" class="reguser-checkbox-label">
+                                        I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+                                    </label>
+                                </div>
+        
+                                <button type="submit" class="reguser-btn-primary">
+                                    <i class="fas fa-user-plus me-2"></i>Create Account
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+  
+
+
+
+      <script>
+        // Tab switching functions
+        function showLoginForm() {
+            $('#reguserLoginForm').addClass('active');
+            $('#reguserRegisterForm').removeClass('active');
+            $('#reguserLoginTab').addClass('active');
+            $('#reguserRegisterTab').removeClass('active');
+            $('#reguserHeaderTitle').text('Welcome Back');
+            $('#reguserHeaderSubtitle').text('Sign in to your account');
+        }
+
+        function showRegisterForm() {
+            $('#reguserRegisterForm').addClass('active');
+            $('#reguserLoginForm').removeClass('active');
+            $('#reguserRegisterTab').addClass('active');
+            $('#reguserLoginTab').removeClass('active');
+            $('#reguserHeaderTitle').text('Create Account');
+            $('#reguserHeaderSubtitle').text('Join us today');
+        }
+
+        // Password toggle function
+        function togglePassword(inputId, iconElement) {
+            const input = document.getElementById(inputId);
+            const icon = $(iconElement);
+            
+            if (input.type === 'password') {
+                input.type = 'text';
+                icon.removeClass('fa-eye').addClass('fa-eye-slash');
+            } else {
+                input.type = 'password';
+                icon.removeClass('fa-eye-slash').addClass('fa-eye');
+            }
+        }
+
+        $(document).ready(function() {
+            // Login form submission
+            $('#reguserLoginFormSubmit').submit(function(e) {
+                e.preventDefault();
+                
+                const email = $('#reguserLoginEmail').val();
+                const password = $('#reguserLoginPassword').val();
+                
+                // Simulate login process
+                const $submitBtn = $(this).find('.reguser-btn-primary');
+                const originalText = $submitBtn.html();
+                $submitBtn.html('<i class="fas fa-spinner fa-spin me-2"></i>Signing In...');
+                $submitBtn.prop('disabled', true);
+
+                setTimeout(function() {
+                    alert(`Login successful!\nEmail: ${email}`);
+                    $submitBtn.html(originalText);
+                    $submitBtn.prop('disabled', false);
+                }, 2000);
+            });
+
+            // Registration form submission
+            $('#reguserRegisterFormSubmit').submit(function(e) {
+                e.preventDefault();
+                
+                const formData = {
+                    fullName: $('#reguserRegFullName').val(),
+                    gender: $('#reguserRegGender').val(),
+                    country: $('#reguserRegCountry').val(),
+                    city: $('#reguserRegCity').val(),
+                    email: $('#reguserRegEmail').val(),
+                    contact: $('#reguserRegContact').val(),
+                    password: $('#reguserRegPassword').val()
+                };
+                
+                // Simulate registration process
+                const $submitBtn = $(this).find('.reguser-btn-primary');
+                const originalText = $submitBtn.html();
+                $submitBtn.html('<i class="fas fa-spinner fa-spin me-2"></i>Creating Account...');
+                $submitBtn.prop('disabled', true);
+
+                setTimeout(function() {
+                    alert(`Registration successful!\nWelcome, ${formData.fullName}!`);
+                    $submitBtn.html(originalText);
+                    $submitBtn.prop('disabled', false);
+                }, 2000);
+            });
+
+            // Social login handlers
+            $('.reguser-social-btn').click(function(e) {
+                e.preventDefault();
+                const platform = $(this).hasClass('reguser-google') ? 'Google' :
+                               $(this).hasClass('reguser-facebook') ? 'Facebook' :
+                               $(this).hasClass('reguser-instagram') ? 'Instagram' : 'Social';
+                
+                alert(`${platform} login would be implemented here`);
+            });
+
+            // Form validation enhancements
+            $('.reguser-input, .reguser-select').on('blur', function() {
+                if ($(this).is(':required') && !$(this).val()) {
+                    $(this).css('border-color', '#ef4444');
+                } else {
+                    $(this).css('border-color', '#e2e8f0');
+                }
+            });
+
+            $('.reguser-input, .reguser-select').on('input change', function() {
+                if ($(this).val()) {
+                    $(this).css('border-color', '#10b981');
+                }
+            });
+
+            // Phone number formatting
+            $('#reguserRegContact').on('input', function() {
+                let value = $(this).val().replace(/\D/g, '');
+                if (value.length >= 6) {
+                    value = value.replace(/(\d{3})(\d{3})(\d{4})/, '($1) $2-$3');
+                } else if (value.length >= 3) {
+                    value = value.replace(/(\d{3})(\d{3})/, '($1) $2');
+                }
+                $(this).val(value);
+            });
+        });
+    </script>
+
+</main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- FOOTER  -->
+<footer class="footer">
+    <div class="footer-wave"></div>
+    <div class="footer-container">
+        <div class="footer-content">
+            <div class="footer-section company-info">
+                <div class="logo">Sea Breeze Maldives</div>
+                <p>Discover the ultimate tropical paradise in the heart of the Maldives. Experience pristine beaches, crystal-clear waters, and world-class hospitality that will create memories to last a lifetime.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                    <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                    <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                    <a href="#" class="social-link" aria-label="YouTube">📺</a>
+                    <a href="#" class="social-link" aria-label="TripAdvisor">✈️</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Accommodations</a></li>
+                    <li><a href="#">Activities</a></li>
+                    <li><a href="#">Dining</a></li>
+                    <li><a href="#">Special Offers</a></li>
+                    <li><a href="#">Gallery</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Spa & Wellness</a></li>
+                    <li><a href="#">Water Sports</a></li>
+                    <li><a href="#">Island Excursions</a></li>
+                    <li><a href="#">Diving Center</a></li>
+                    <li><a href="#">Wedding Packages</a></li>
+                    <li><a href="#">Conference Facilities</a></li>
+                    <li><a href="#">Airport Transfers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Get in Touch</h3>
+                <div class="contact-item">
+                    <span class="icon">📍</span>
+                    <span>North Male Atoll<br>Maldives, 20026</span>
+                </div>
+                <div class="contact-item">
+                    <span class="icon">📞</span>
+                    <span>+960 664-0101</span>
+                </div>
+                <div class="contact-item">
+                    <span class="icon">✉️</span>
+                    <span>info@seabreeze.mv</span>
+                </div>
+                
+                <h3 style="margin-top: 30px; font-size: 16px;">Newsletter</h3>
+                <p style="color: rgba(255,255,255,0.8); font-size: 14px; margin-bottom: 15px;">Subscribe for exclusive offers</p>
+                <form class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Your email address" required>
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <div class="copyright">
+                    Copyright © 2025 <a href="#">Sea Breeze Maldives</a> Company. All rights reserved.
+                </div>
+                <ul class="footer-bottom-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                    <li><a href="#">Sitemap</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer>
+
+ <!-- END FOOTER  -->
+
+
+
+
+
+ 
+
+</body>
+<script src="js/seabreeze.js"></script>
+<script src="bootstrap/bootstrap.bundle.min.js"></script>
+
+<script>
+    // Fade out the preloader when the page is fully loaded
+    window.addEventListener('load', function () {
+      // small delay to show the animation; adjust or remove if you like
+      setTimeout(function(){
+        var el = document.getElementById('preloader');
+        if (el) el.classList.add('loaded');
+      }, 400);
+    });
+  </script>
+</html>

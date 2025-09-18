@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="css/bootstrap.min.css" rel="stylesheet"> 
+    <link href="css/seabreeze.css" rel="stylesheet">
+    <link href="font-awesome/css/all.min.css" rel="stylesheet">
+    <script src="js/jquery.min.js"></script>
+    <title>Sea Breeze Maldives</title>
+  
+ 
+</head>
+<body>
+
+        <!-- PRELOADER -->
+        <div class="js-preloader" id="preloader">
+            <div class="preloader-inner">
+              <div class="wave-loader">
+                <div class="wave wave1"></div>
+                <div class="wave wave2"></div>
+                <div class="wave wave3"></div>
+                <div class="brand">Sea Breeze Maldives</div>
+              </div>
+            </div>
+          </div>          
+        <!-- PRELOADER -->
+
+        <!-- HEADER  -->
+         
+    <header class="header" id="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <img src="images/logo.png" alt="Company Logo">
+            </a>
+            
+            <nav>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="aboutus.html" class="nav-link">About</a>
+                    </li>
+                    <!-- <li class="nav-item">
+                        <a href="#" class="nav-link">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Portfolio</a>
+                    </li> -->
+                    <li class="nav-item">
+                        <a href="contactus.html" class="nav-link">Contact</a>
+                    </li>
+                    <a href="Login.html" class="cta-button">Sign In </a>
+                </ul>
+                
+               
+            </nav>
+            
+            <div class="mobile-toggle" id="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu">
+        <ul class="mobile-menu-list">
+            <li class="mobile-menu-item">
+                <a href="index.html" class="mobile-menu-link active">Home</a>
+            </li>
+            <li class="mobile-menu-item">
+                <a href="aboutus.html" class="mobile-menu-link">About</a>
+            </li>
+            <!-- <li class="mobile-menu-item">
+                <a href="aboutus.html" class="mobile-menu-link">Services</a>
+            </li> -->
+            <!-- <li class="mobile-menu-item">
+                <a href="#" class="mobile-menu-link">Portfolio</a>
+            </li> -->
+            <li class="mobile-menu-item">
+                <a href="contactus.html" class="mobile-menu-link">Contact</a>
+            </li>
+        </ul>
+        <div class="mobile-cta">
+            <a href="login.html" class="cta-button" style="display: block; text-align: center; margin-left: 0;">Sign In</a>
+        </div>
+    </div>
+ 
+         <!-- END HEADER  -->
+
+<!-- MAIN CONTENT AREA  -->
+
+<main class="seabreeze-content">
+
+
+<!-- TOP ICONS  -->
+ 
+<div class="top-iconset">
+    <div class="container-fluid">
+             
+        <div class="row justify-content-center g-4">
+            <div class="col-xl-3 col-lg-3 col-md-3 col-sm-3 col-3 fade-in">
+                <a href="population.html" class="top-iconset-item">
+                    <div class="top-iconset-wrapper">
+                        <i class="fa fa-hotel"></i>
+                    </div>
+                    <h4>Boutique Hotels</h4>
+                </a>
+            </div>
+            
+            <div class="col-xl-3 col-lg-3 col-md-3 col-sm-3 col-3 fade-in">
+                <a href="pricing.html" class="top-iconset-item">
+                    <div class="top-iconset-wrapper">
+                        <i class="fa fa-bed"></i>
+                    </div>
+                    <h4>Day Stay</h4>
+                </a>
+            </div>
+            
+            <div class="col-xl-3 col-lg-3 col-md-3 col-sm-3 col-3 fade-in">
+                <a href="territory.html" class="top-iconset-item">
+                    <div class="top-iconset-wrapper">
+                        <i class="fa fa-umbrella-beach"></i>
+                    </div>
+                    <h4>Resorts</h4>
+                </a>
+            </div>
+            
+            <div class="col-xl-3 col-lg-3 col-md-3 col-sm-3 col-3 fade-in">
+                <a href="pricing.html" class="top-iconset-item">
+                    <div class="top-iconset-wrapper">
+                        <i class="fa fa-ship"></i>
+                    </div>
+                    <h4>Safari</h4>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+ 
+
+ <!-- END TOP ICONS  -->
+
+
+ <!-- SEARCH BAR  -->
+ 
+
+<div class="search-container"> 
+    
+    <div class="search-form">
+        <div class="row g-4">
+            <!-- Destination Dropdown -->
+            <div class="col-lg-3 col-md-6 col-12"> 
+                <div class="search-input-icon"> 
+                    <select class="search-form-select" id="destination">
+                        <option value="">Choose destination...</option>
+                        <option value="paris">Paris, France</option>
+                        <option value="tokyo">Tokyo, Japan</option>
+                        <option value="bali">Bali, Indonesia</option>
+                        <option value="newyork">New York, USA</option>
+                        <option value="london">London, UK</option>
+                        <option value="rome">Rome, Italy</option>
+                        <option value="dubai">Dubai, UAE</option>
+                        <option value="maldives">Maldives</option>
+                        <option value="thailand">Bangkok, Thailand</option>
+                        <option value="greece">Santorini, Greece</option>
+                        <option value="iceland">Reykjavik, Iceland</option>
+                        <option value="australia">Sydney, Australia</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Price Range -->
+            <div class="col-lg-3 col-md-6 col-12"> 
+                <div class="search-search-price-range-container">
+                    <input type="range" class="search-price-range" id="priceRange" min="100" max="5000" value="1000" step="100">
+                    <div class="search-price-display">
+                        <span>$100</span>
+                        <span id="currentPrice">$1,000</span>
+                        <span>$5,000</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vacation Type -->
+            <div class="col-lg-3 col-md-6 col-12"> 
+                <div class="search-input-icon"> 
+                    <select class="search-form-select" id="vacationType">
+                        <option value="">Select type...</option>
+                        <option value="beach">Beach & Resort</option>
+                        <option value="adventure">Adventure & Hiking</option>
+                        <option value="cultural">Cultural & Historical</option>
+                        <option value="city">City Break</option>
+                        <option value="romantic">Romantic Getaway</option>
+                        <option value="family">Family Vacation</option>
+                        <option value="luxury">Luxury Travel</option>
+                        <option value="backpacking">Backpacking</option>
+                        <option value="wildlife">Wildlife & Safari</option>
+                        <option value="cruise">Cruise</option>
+                        <option value="ski">Ski & Winter Sports</option>
+                        <option value="wellness">Wellness & Spa</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Search Button -->
+            <div class="col-lg-3 col-md-6 col-12 d-flex align-items-end">
+                <button type="button" class="search-btn">
+                    <i class="fas fa-search me-2"></i>Search Deals
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+ 
+  <!-- END SEARCH BAR  -->
+
+
+  <!-- HOTEL CARDS  -->
+  <div class="container-fluid   py-5">
+    <div class="row g-4">
+        <!-- Hotel Card 1 -->
+        <div class="col-lg-4 col-md-6">
+            <div class="card hcard-hotel-card">
+                <div class="position-relative">
+                    <button class="hcard-favorite-btn">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <div id="hcard-carousel1" class="carousel slide hcard-hotel-carousel" data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#hcard-carousel1" data-bs-slide-to="0" class="active"></button>
+                            <button type="button" data-bs-target="#hcard-carousel1" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#hcard-carousel1" data-bs-slide-to="2"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="images/best-03.jpg" class="d-block w-100" alt="Hotel Exterior">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="images/best-04.jpg" class="d-block w-100" alt="Hotel Room">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="images/best-05.jpg" class="d-block w-100" alt="Hotel Pool">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#hcard-carousel1" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#hcard-carousel1" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+                </div>
+                <div class="hcard-hotel-info">
+                    <h5 class="hcard-hotel-title">Grand Oceanview Resort</h5>
+                    <p class="hcard-hotel-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Miami Beach, Florida
+                    </p>
+                    <div class="hcard-hotel-rating">
+                        <div class="hcard-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="hcard-rating-text">4.8 (324 reviews)</span>
+                    </div>
+                    <p class="hcard-hotel-description">
+                        Luxury beachfront resort with stunning ocean views, world-class spa, and exceptional dining experiences.
+                    </p>
+                    <div class="hcard-hotel-amenities">
+                        <span class="hcard-amenity-tag">Free WiFi</span>
+                        <span class="hcard-amenity-tag">Pool</span>
+                        <span class="hcard-amenity-tag">Spa</span>
+                        <span class="hcard-amenity-tag">Restaurant</span>
+                    </div>
+                    <div class="hcard-hotel-footer">
+                        <div class="hcard-hotel-price">
+                            <span class="hcard-price-amount">$299</span>
+                            <span class="hcard-price-period">per night</span>
+                        </div>
+                        <a href="hotel.html" class="btn hcard-btn-book">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hotel Card 2 -->
+        <div class="col-lg-4 col-md-6">
+            <div class="card hcard-hotel-card">
+                <div class="position-relative">
+                    <button class="hcard-favorite-btn">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <div id="hcard-carousel2" class="carousel slide hcard-hotel-carousel" data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#hcard-carousel2" data-bs-slide-to="0" class="active"></button>
+                            <button type="button" data-bs-target="#hcard-carousel2" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#hcard-carousel2" data-bs-slide-to="2"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="images/best-01.jpg" class="d-block w-100" alt="Hotel Exterior">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="images/best-04.jpg" class="d-block w-100" alt="Hotel Room">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="images/best-02.jpg" class="d-block w-100" alt="Hotel Pool">
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#hcard-carousel2" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#hcard-carousel2" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+                </div>
+                <div class="hcard-hotel-info">
+                    <h5 class="hcard-hotel-title">Urban Boutique Hotel</h5>
+                    <p class="hcard-hotel-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Manhattan, New York
+                    </p>
+                    <div class="hcard-hotel-rating">
+                        <div class="hcard-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="hcard-rating-text">4.6 (189 reviews)</span>
+                    </div>
+                    <p class="hcard-hotel-description">
+                        Stylish boutique hotel in the heart of the city, featuring modern amenities and personalized service.
+                    </p>
+                    <div class="hcard-hotel-amenities">
+                        <span class="hcard-amenity-tag">Free WiFi</span>
+                        <span class="hcard-amenity-tag">Gym</span>
+                        <span class="hcard-amenity-tag">Bar</span>
+                        <span class="hcard-amenity-tag">Business Center</span>
+                    </div>
+                    <div class="hcard-hotel-footer">
+                        <div class="hcard-hotel-price">
+                            <span class="hcard-price-amount">$189</span>
+                            <span class="hcard-price-period">per night</span>
+                        </div>
+                        <a href="hotel.html" class="btn hcard-btn-book">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hotel Card 3 -->
+        <div class="col-lg-4 col-md-6">
+            <div class="card hcard-hotel-card">
+                <div class="position-relative">
+                    <button class="hcard-favorite-btn active">
+                        <i class="fas fa-heart"></i>
+                    </button>
+                    <div id="hcard-carousel3" class="carousel slide hcard-hotel-carousel" data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#hcard-carousel3" data-bs-slide-to="0" class="active"></button>
+                            <button type="button" data-bs-target="#hcard-carousel3" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#hcard-carousel3" data-bs-slide-to="2"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="images/best-02.jpg" class="d-block w-100" alt="Hotel Exterior">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="images/best-03.jpg" class="d-block w-100" alt="Hotel Room">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="images/best-05.jpg" class="d-block w-100" alt="Hotel Pool">
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#hcard-carousel3" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#hcard-carousel3" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+                </div>
+                <div class="hcard-hotel-info">
+                    <h5 class="hcard-hotel-title">Mountain Lodge Retreat</h5>
+                    <p class="hcard-hotel-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Aspen, Colorado
+                    </p>
+                    <div class="hcard-hotel-rating">
+                        <div class="hcard-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <span class="hcard-rating-text">4.3 (97 reviews)</span>
+                    </div>
+                    <p class="hcard-hotel-description">
+                        Cozy mountain retreat with breathtaking alpine views, perfect for outdoor enthusiasts and relaxation.
+                    </p>
+                    <div class="hcard-hotel-amenities">
+                        <span class="hcard-amenity-tag">Ski Access</span>
+                        <span class="hcard-amenity-tag">Fireplace</span>
+                        <span class="hcard-amenity-tag">Hiking</span>
+                        <span class="hcard-amenity-tag">Hot Tub</span>
+                    </div>
+                    <div class="hcard-hotel-footer">
+                        <div class="hcard-hotel-price">
+                            <span class="hcard-price-amount">$249</span>
+                            <span class="hcard-price-period">per night</span>
+                        </div>
+                        <a href="hotel.html" class="btn hcard-btn-book">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Safari Card 1 -->
+        <div class="col-lg-4 col-md-6">
+            <div class="card safari-trip-card">
+                <div class="position-relative">
+                    <div class="safari-difficulty-badge">Moderate</div>
+                    <button class="safari-favorite-btn">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <div id="safari-carousel1" class="carousel slide safari-trip-carousel" data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#safari-carousel1" data-bs-slide-to="0" class="active"></button>
+                            <button type="button" data-bs-target="#safari-carousel1" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#safari-carousel1" data-bs-slide-to="2"></button>
+                        </div>
+                        <div class="carousel-inner">
+
+                            <div class="carousel-item active">
+                                  <img src="images/best-03.jpg"  class="d-block w-100" alt="African Safari">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="images/best-04.jpg" class="d-block w-100" alt="Wildlife Viewing">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="images/best-05.jpg" class="d-block w-100" alt="Safari Camp">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#safari-carousel1" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#safari-carousel1" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+                </div>
+                <div class="safari-trip-info">
+                    <h5 class="safari-trip-title">Serengeti Wildlife Safari</h5>
+                    <p class="safari-trip-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Serengeti National Park, Tanzania
+                    </p>
+                    <div class="safari-trip-duration">7 Days / 6 Nights</div>
+                    <div class="safari-trip-rating">
+                        <div class="safari-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="safari-rating-text">4.9 (127 adventures)</span>
+                    </div>
+                    <p class="safari-trip-description">
+                        "Witness the Great Migration and encounter the Big Five in their natural habitat. An unforgettable journey through Africa's most iconic wilderness."
+                    </p>
+                    <div class="safari-trip-features">
+                        <span class="safari-feature-tag">Game Drives</span>
+                        <span class="safari-feature-tag">Big Five</span>
+                        <span class="safari-feature-tag">Expert Guide</span>
+                        <span class="safari-feature-tag">Luxury Camp</span>
+                    </div>
+                    <div class="safari-trip-footer">
+                        <div class="safari-trip-price">
+                            <span class="safari-price-amount">$2,899</span>
+                            <span class="safari-price-period">per person</span>
+                        </div>
+                        <a href="safari.html" class="btn safari-btn-book">Book Adventure</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Safari Card 2 -->
+        <div class="col-lg-4 col-md-6">
+            <div class="card safari-trip-card">
+                <div class="position-relative">
+                    <div class="safari-difficulty-badge">Challenging</div>
+                    <button class="safari-favorite-btn active">
+                        <i class="fas fa-heart"></i>
+                    </button>
+                    <div id="safari-carousel2" class="carousel slide safari-trip-carousel" data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#safari-carousel2" data-bs-slide-to="0" class="active"></button>
+                            <button type="button" data-bs-target="#safari-carousel2" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#safari-carousel2" data-bs-slide-to="2"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="images/best-03.jpg"  class="d-block w-100" alt="African Safari">
+                          </div>
+                          <div class="carousel-item">
+                              <img src="images/best-04.jpg" class="d-block w-100" alt="Wildlife Viewing">
+                          </div>
+                          <div class="carousel-item">
+                              <img src="images/best-05.jpg" class="d-block w-100" alt="Safari Camp">
+                          </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#safari-carousel2" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#safari-carousel2" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+                </div>
+                <div class="safari-trip-info">
+                    <h5 class="safari-trip-title">Great Barrier Reef Dive</h5>
+                    <p class="safari-trip-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Cairns, Queensland, Australia
+                    </p>
+                    <div class="safari-trip-duration">5 Days / 4 Nights</div>
+                    <div class="safari-trip-rating">
+                        <div class="safari-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="safari-rating-text">4.7 (89 divers)</span>
+                    </div>
+                    <p class="safari-trip-description">
+                        "Explore the world's largest coral reef system. Dive into crystal-clear waters and discover vibrant marine life in this underwater paradise."
+                    </p>
+                    <div class="safari-trip-features">
+                        <span class="safari-feature-tag">Certified Diving</span>
+                        <span class="safari-feature-tag">Marine Guide</span>
+                        <span class="safari-feature-tag">Equipment</span>
+                        <span class="safari-feature-tag">Boat Tours</span>
+                    </div>
+                    <div class="safari-trip-footer">
+                        <div class="safari-trip-price">
+                            <span class="safari-price-amount">$1,599</span>
+                            <span class="safari-price-period">per person</span>
+                        </div>
+                        <a href="safari.html" class="btn safari-btn-book">Book Adventure</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Safari Card 3 -->
+        <div class="col-lg-4 col-md-6">
+            <div class="card safari-trip-card">
+                <div class="position-relative">
+                    <div class="safari-difficulty-badge">Easy</div>
+                    <button class="safari-favorite-btn">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <div id="safari-carousel3" class="carousel slide safari-trip-carousel" data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#safari-carousel3" data-bs-slide-to="0" class="active"></button>
+                            <button type="button" data-bs-target="#safari-carousel3" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#safari-carousel3" data-bs-slide-to="2"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="images/best-03.jpg"  class="d-block w-100" alt="African Safari">
+                          </div>
+                          <div class="carousel-item">
+                              <img src="images/best-04.jpg" class="d-block w-100" alt="Wildlife Viewing">
+                          </div>
+                          <div class="carousel-item">
+                              <img src="images/best-05.jpg" class="d-block w-100" alt="Safari Camp">
+                          </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#safari-carousel3" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#safari-carousel3" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+                </div>
+                <div class="safari-trip-info">
+                    <h5 class="safari-trip-title">Himalayan Base Camp Trek</h5>
+                    <p class="safari-trip-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Everest Region, Nepal
+                    </p>
+                    <div class="safari-trip-duration">14 Days / 13 Nights</div>
+                    <div class="safari-trip-rating">
+                        <div class="safari-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <span class="safari-rating-text">4.4 (156 trekkers)</span>
+                    </div>
+                    <p class="safari-trip-description">
+                        "Journey to the base of the world's highest peak. Experience breathtaking mountain vistas and immerse yourself in Sherpa culture."
+                    </p>
+                    <div class="safari-trip-features">
+                        <span class="safari-feature-tag">Mountain Guide</span>
+                        <span class="safari-feature-tag">Sherpa Culture</span>
+                        <span class="safari-feature-tag">Tea Houses</span>
+                        <span class="safari-feature-tag">Permits Inc.</span>
+                    </div>
+                    <div class="safari-trip-footer">
+                        <div class="safari-trip-price">
+                            <span class="safari-price-amount">$3,299</span>
+                            <span class="safari-price-period">per person</span>
+                        </div>
+                        <a href="safari.html" class="btn safari-btn-book">Book Adventure</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+  <!-- END HOTEL CARDS  -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- 
+
+
+    <h1>Professional Header Design</h1>
+    <p>This is a modern, responsive header with smooth animations, glassmorphism effects, and mobile-first design. Scroll down to see the header behavior change.</p>
+    
+    <div class="seabreeze-section">
+        <h2>Responsive Features</h2>
+        <p>✅ Mobile-first responsive design<br>
+        ✅ Smooth scroll animations<br>
+        ✅ Glassmorphism backdrop blur<br>
+        ✅ Interactive hover effects<br>
+        ✅ Modern gradient buttons<br>
+        ✅ Professional color scheme</p>
+    </div>
+    
+    <div class="seabreeze-section">
+        <h2>More Content</h2>
+        <p>Keep scrolling to test the header's sticky behavior and animation effects. The header will become more compact and change its appearance as you scroll.</p>
+    </div>
+    
+    <div class="seabreeze-section">
+        <h2>Mobile Optimization</h2>
+        <p>Resize your browser window or view on mobile to see the responsive hamburger menu in action. The mobile menu slides down smoothly with backdrop blur effects.</p>
+    </div> -->
+</main>
+<!--END  MAIN CONTENT AREA  -->
+
+
+<!-- FOOTER  -->
+<footer class="footer">
+    <div class="footer-wave"></div>
+    <div class="footer-container">
+        <div class="footer-content">
+            <div class="footer-section company-info">
+                <div class="logo">Sea Breeze Maldives</div>
+                <p>Discover the ultimate tropical paradise in the heart of the Maldives. Experience pristine beaches, crystal-clear waters, and world-class hospitality that will create memories to last a lifetime.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                    <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                    <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                    <a href="#" class="social-link" aria-label="YouTube">📺</a>
+                    <a href="#" class="social-link" aria-label="TripAdvisor">✈️</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Accommodations</a></li>
+                    <li><a href="#">Activities</a></li>
+                    <li><a href="#">Dining</a></li>
+                    <li><a href="#">Special Offers</a></li>
+                    <li><a href="#">Gallery</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Spa & Wellness</a></li>
+                    <li><a href="#">Water Sports</a></li>
+                    <li><a href="#">Island Excursions</a></li>
+                    <li><a href="#">Diving Center</a></li>
+                    <li><a href="#">Wedding Packages</a></li>
+                    <li><a href="#">Conference Facilities</a></li>
+                    <li><a href="#">Airport Transfers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Get in Touch</h3>
+                <div class="contact-item">
+                    <span class="icon">📍</span>
+                    <span>North Male Atoll<br>Maldives, 20026</span>
+                </div>
+                <div class="contact-item">
+                    <span class="icon">📞</span>
+                    <span>+960 664-0101</span>
+                </div>
+                <div class="contact-item">
+                    <span class="icon">✉️</span>
+                    <span>info@seabreeze.mv</span>
+                </div>
+                
+                <h3 style="margin-top: 30px; font-size: 16px;">Newsletter</h3>
+                <p style="color: rgba(255,255,255,0.8); font-size: 14px; margin-bottom: 15px;">Subscribe for exclusive offers</p>
+                <form class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Your email address" required>
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <div class="copyright">
+                    Copyright © 2025 <a href="#">Sea Breeze Maldives</a> Company. All rights reserved.
+                </div>
+                <ul class="footer-bottom-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                    <li><a href="#">Sitemap</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer>
+
+ <!-- END FOOTER  -->
+
+
+
+
+
+
+
+
+
+
+
+</body>
+<script src="js/seabreeze.js"></script>
+<script src="bootstrap/bootstrap.bundle.min.js"></script>
+
+<script>
+    // Fade out the preloader when the page is fully loaded
+    window.addEventListener('load', function () {
+      // small delay to show the animation; adjust or remove if you like
+      setTimeout(function(){
+        var el = document.getElementById('preloader');
+        if (el) el.classList.add('loaded');
+      }, 400);
+    });
+  </script>
+</html>

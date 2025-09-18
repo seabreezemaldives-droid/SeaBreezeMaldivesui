@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="css/bootstrap.min.css" rel="stylesheet"> 
+    <link href="css/seabreeze.css" rel="stylesheet">
+    <link href="font-awesome/css/all.min.css" rel="stylesheet">
+    <script src="js/jquery.min.js"></script>
+    <title>Payment History</title>
+  
+ 
+</head>
+
+ 
+<body>
+
+        <!-- PRELOADER -->
+        <div class="js-preloader" id="preloader">
+            <div class="preloader-inner">
+              <div class="wave-loader">
+                <div class="wave wave1"></div>
+                <div class="wave wave2"></div>
+                <div class="wave wave3"></div>
+                <div class="brand">Sea Breeze Maldives</div>
+              </div>
+            </div>
+          </div>          
+        <!-- PRELOADER -->
+
+        <!-- HEADER  -->
+         
+    <header class="header" id="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <img src="images/logo.png" alt="Company Logo">
+            </a>
+            
+            <nav>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="mytrips.html" class="nav-link">My Bookings</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="myprofile.html" class="nav-link">Profile</a>
+                    </li> 
+                    <li class="nav-item">
+                        <a href="paymenthistory.html" class="nav-link">Payments</a>
+                    </li>
+                    <a href="index.html" class="cta-button">Logout </a>
+                </ul>
+                
+               
+            </nav>
+            
+            <div class="mobile-toggle" id="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu">
+        <ul class="mobile-menu-list">
+            <li class="mobile-menu-item">
+                <a href="index.html" class="mobile-menu-link active">Home</a>
+            </li>
+            <li class="mobile-menu-item">
+                <a href="mytrips.html" class="mobile-menu-link">My Bookings</a>
+            </li>
+            <li class="mobile-menu-item">
+                <a href="myprofile.html" class="mobile-menu-link">Profile</a>
+            </li> 
+            <li class="mobile-menu-item">
+                <a href="paymenthistory.html" class="mobile-menu-link">Payments</a>
+            </li>
+        </ul>
+        <div class="mobile-cta">
+            <a href="index.html" class="cta-button" style="display: block; text-align: center; margin-left: 0;">Logout</a>
+        </div>
+    </div>
+ 
+         <!-- END HEADER  -->
+
+ 
+ 
+
+<main class="seabreeze-content">
+
+ 
+     <!-- Hero Section -->
+     <section class="hdetail-hero-section" style="background-image: url(images/about-content-bg.jpg);">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <div class="hdetail-hero-content">
+                        <div class="hdetail-rating-badge">
+                            <div class="hdetail-star-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span>5-Star Luxury Resort</span>
+                        </div>
+                        <h1 class="hdetail-hero-title">Ocean Breeze Resort</h1>
+                        <p class="hdetail-hero-subtitle">Beachfront luxury with breathtaking sunset views</p>
+                        <div class="hdetail-location-info">
+                            <div class="hdetail-location-text">
+                                <i class="fas fa-map-marker-alt me-2"></i>
+                                123 Paradise Beach, Maldives
+                            </div>
+                        </div>
+                        <div class="hdetail-distance-badges">
+                            <span class="hdetail-distance-badge">Airport: 15 min</span>
+                            <span class="hdetail-distance-badge">City Center: 20 min</span>
+                            <span class="hdetail-distance-badge">Beach: 0 min</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hdetail-booking-card-float d-none d-lg-block">
+            <div class="hdetail-booking-card">
+                <div class="hdetail-price-display">
+                    $299 <span class="hdetail-price-period">/night</span>
+                </div>
+                <div class="hdetail-deal-badges">
+                    <span class="hdetail-deal-badge success">20% OFF</span>
+                    <span class="hdetail-deal-badge warning">Hot Deal</span>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Check-in</label>
+                    <input type="date" class="form-control hdetail-form-control">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Check-out</label>
+                    <input type="date" class="form-control hdetail-form-control">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Guests</label>
+                    <select class="form-select hdetail-form-select">
+                        <option>1 Guest</option>
+                        <option>2 Guests</option>
+                        <option>3 Guests</option>
+                        <option>4 Guests</option>
+                    </select>
+                </div>
+                <button class="btn hdetail-btn-primary w-100">Book Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="hdetail-section">
+        <div class="container">
+            <h2 class="hdetail-section-title hdetail-animate-on-scroll">Hotel Gallery</h2>
+            <div class="hdetail-gallery-grid hdetail-animate-on-scroll">
+                <div class="hdetail-gallery-item">
+                    <img src="images/best-01.jpg" alt="Luxury Room">
+                    <div class="hdetail-gallery-overlay">
+                        <i class="fas fa-expand hdetail-gallery-icon"></i>
+                    </div>
+                </div>
+                <div class="hdetail-gallery-item">
+                    <img src="images/best-04.jpg" alt="Spa">
+                    <div class="hdetail-gallery-overlay">
+                        <i class="fas fa-expand hdetail-gallery-icon"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Room Types Section -->
+    <section class="hdetail-section">
+        <div class="container">
+            <h2 class="hdetail-section-title hdetail-animate-on-scroll">Room Types & Options</h2>
+            <div class="hdetail-room-grid hdetail-animate-on-scroll">
+                <div class="hdetail-room-card">
+                    <div class="hdetail-room-image">
+                        <img src="images/cities-03.jpg" alt="Ocean View Room">
+                    </div>
+                    <div class="hdetail-room-content">
+                        <h5 class="hdetail-room-title">Ocean View Room</h5>
+                        <p class="hdetail-room-details">32 sq.m | King Bed | Max 2 Adults</p>
+                        <ul class="hdetail-amenities-list">
+                            <li><i class="fas fa-wifi hdetail-amenity-icon"></i>Free Wi-Fi</li>
+                            <li><i class="fas fa-tv hdetail-amenity-icon"></i>Smart TV</li>
+                            <li><i class="fas fa-wind hdetail-amenity-icon"></i>Air Conditioning</li>
+                            <li><i class="fas fa-coffee hdetail-amenity-icon"></i>Minibar</li>
+                        </ul>
+                        <div class="hdetail-room-footer">
+                            <span class="hdetail-room-price">$199/night</span>
+                            <button class="btn hdetail-btn-outline-primary">Select</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hdetail-room-card">
+                    <div class="hdetail-room-image">
+                        <img src="images/best-01.jpg" alt="Deluxe Suite">
+                    </div>
+                    <div class="hdetail-room-content">
+                        <h5 class="hdetail-room-title">Deluxe Suite</h5>
+                        <p class="hdetail-room-details">45 sq.m | King Bed | Max 3 Adults</p>
+                        <ul class="hdetail-amenities-list">
+                            <li><i class="fas fa-wifi hdetail-amenity-icon"></i>Free Wi-Fi</li>
+                            <li><i class="fas fa-tv hdetail-amenity-icon"></i>Smart TV</li>
+                            <li><i class="fas fa-wind hdetail-amenity-icon"></i>Air Conditioning</li>
+                            <li><i class="fas fa-hot-tub hdetail-amenity-icon"></i>Private Jacuzzi</li>
+                        </ul>
+                        <div class="hdetail-room-footer">
+                            <span class="hdetail-room-price">$299/night</span>
+                            <button class="btn hdetail-btn-outline-primary">Select</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hdetail-room-card">
+                    <div class="hdetail-room-image">
+                        <img src="images/best-04.jpg" alt="Presidential Villa">
+                    </div>
+                    <div class="hdetail-room-content">
+                        <h5 class="hdetail-room-title">Presidential Villa</h5>
+                        <p class="hdetail-room-details">80 sq.m | 2 Bedrooms | Max 4 Adults</p>
+                        <ul class="hdetail-amenities-list">
+                            <li><i class="fas fa-wifi hdetail-amenity-icon"></i>Free Wi-Fi</li>
+                            <li><i class="fas fa-swimming-pool hdetail-amenity-icon"></i>Private Pool</li>
+                            <li><i class="fas fa-concierge-bell hdetail-amenity-icon"></i>Butler Service</li>
+                            <li><i class="fas fa-utensils hdetail-amenity-icon"></i>Private Chef</li>
+                        </ul>
+                        <div class="hdetail-room-footer">
+                            <span class="hdetail-room-price">$599/night</span>
+                            <button class="btn hdetail-btn-outline-primary">Select</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Amenities Section -->
+    <section class="hdetail-section hdetail-info-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <h2 class="hdetail-section-title hdetail-animate-on-scroll">About Ocean Breeze Resort</h2>
+                    <p class="hdetail-animate-on-scroll" style="font-size: 1.1rem; color: var(--hdetail-text-gray); margin-bottom: 2rem;">
+                        Nestled on pristine white sands, Ocean Breeze Resort offers an unparalleled luxury experience in the heart of paradise. Our award-winning resort features world-class amenities, exceptional dining, and breathtaking ocean views from every room. Whether you're seeking relaxation or adventure, our dedicated team ensures every moment of your stay is extraordinary.
+                    </p>
+                    
+                    <h3 class="hdetail-animate-on-scroll" style="font-size: 1.8rem; font-weight: 600; color: var(--hdetail-text-dark); margin-bottom: 1.5rem;">Facilities & Amenities</h3>
+                    <div class="hdetail-amenities-grid hdetail-animate-on-scroll">
+                        <div class="hdetail-amenity-item">
+                            <i class="fas fa-swimming-pool"></i>
+                            <span>Infinity Pool</span>
+                        </div>
+                        <div class="hdetail-amenity-item">
+                            <i class="fas fa-spa"></i>
+                            <span>Full-Service Spa</span>
+                        </div>
+                        <div class="hdetail-amenity-item">
+                            <i class="fas fa-dumbbell"></i>
+                            <span>Fitness Center</span>
+                        </div>
+                        <div class="hdetail-amenity-item">
+                            <i class="fas fa-utensils"></i>
+                            <span>3 Restaurants & 2 Bars</span>
+                        </div>
+                        <div class="hdetail-amenity-item">
+                            <i class="fas fa-car"></i>
+                            <span>Valet Parking</span>
+                        </div>
+                        <div class="hdetail-amenity-item">
+                            <i class="fas fa-wifi"></i>
+                            <span>Free Wi-Fi</span>
+                        </div>
+                        <div class="hdetail-amenity-item">
+                            <i class="fas fa-concierge-bell"></i>
+                            <span>24/7 Concierge</span>
+                        </div>
+                        <div class="hdetail-amenity-item">
+                            <i class="fas fa-child"></i>
+                            <span>Kids Club</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="hdetail-sidebar-card hdetail-animate-on-scroll">
+                        <div class="hdetail-card-header-custom">
+                            <h5>Nearby Attractions</h5>
+                        </div>
+                        <div class="hdetail-card-body-custom">
+                            <ul class="hdetail-attractions-list">
+                                <li class="hdetail-attraction-item">
+                                    <div class="hdetail-attraction-info">
+                                        <i class="fas fa-umbrella-beach" style="color: var(--hdetail-primary-color);"></i>
+                                        <span>Paradise Beach</span>
+                                    </div>
+                                    <span class="hdetail-attraction-distance">0.1 km</span>
+                                </li>
+                                <li class="hdetail-attraction-item">
+                                    <div class="hdetail-attraction-info">
+                                        <i class="fas fa-ship" style="color: var(--hdetail-primary-color);"></i>
+                                        <span>Marina</span>
+                                    </div>
+                                    <span class="hdetail-attraction-distance">2.5 km</span>
+                                </li>
+                                <li class="hdetail-attraction-item">
+                                    <div class="hdetail-attraction-info">
+                                        <i class="fas fa-shopping-bag" style="color: var(--hdetail-primary-color);"></i>
+                                        <span>Local Market</span>
+                                    </div>
+                                    <span class="hdetail-attraction-distance">5.0 km</span>
+                                </li>
+                                <li class="hdetail-attraction-item">
+                                    <div class="hdetail-attraction-info">
+                                        <i class="fas fa-plane" style="color: var(--hdetail-primary-color);"></i>
+                                        <span>Airport</span>
+                                    </div>
+                                    <span class="hdetail-attraction-distance">15.0 km</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="hdetail-sidebar-card hdetail-animate-on-scroll">
+                        <div class="hdetail-card-header-custom">
+                            <h5>Add-ons & Extras</h5>
+                        </div>
+                        <div class="hdetail-card-body-custom">
+                            <div class="hdetail-addon-item">
+                                <input class="form-check-input hdetail-form-check-input" type="checkbox" id="hdetail-airport-transfer">
+                                <label class="form-check-label" for="hdetail-airport-transfer">
+                                    Airport Transfer (+$45)
+                                </label>
+                            </div>
+                            <div class="hdetail-addon-item">
+                                <input class="form-check-input hdetail-form-check-input" type="checkbox" id="hdetail-spa-package">
+                                <label class="form-check-label" for="hdetail-spa-package">
+                                    Spa Package (+$120)
+                                </label>
+                            </div>
+                            <div class="hdetail-addon-item">
+                                <input class="form-check-input hdetail-form-check-input" type="checkbox" id="hdetail-meal-plan">
+                                <label class="form-check-label" for="hdetail-meal-plan">
+                                    All-Inclusive Meals (+$89/day)
+                                </label>
+                            </div>
+                            <div class="hdetail-addon-item">
+                                <input class="form-check-input hdetail-form-check-input" type="checkbox" id="hdetail-extra-bed">
+                                <label class="form-check-label" for="hdetail-extra-bed">
+                                    Extra Bed (+$35/night)
+                                </label>
+                            </div>
+                            <div class="hdetail-addon-item">
+                                <input class="form-check-input hdetail-form-check-input" type="checkbox" id="hdetail-tours">
+                                <label class="form-check-label" for="hdetail-tours">
+                                    Island Tours (+$75)
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mobile Booking Card -->
+                    <div class="hdetail-sidebar-card d-lg-none">
+                        <div class="hdetail-card-header-custom">
+                            <h4>Book Your Stay</h4>
+                        </div>
+                        <div class="hdetail-card-body-custom">
+                            <div class="hdetail-price-display" style="text-align: center; margin-bottom: 1rem;">
+                                $299 <span class="hdetail-price-period">/night</span>
+                            </div>
+                            <div class="hdetail-deal-badges" style="justify-content: center; margin-bottom: 1.5rem;">
+                                <span class="hdetail-deal-badge success">20% OFF</span>
+                                <span class="hdetail-deal-badge warning">Hot Deal</span>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Check-in</label>
+                                <input type="date" class="form-control hdetail-form-control">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Check-out</label>
+                                <input type="date" class="form-control hdetail-form-control">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Guests</label>
+                                <select class="form-select hdetail-form-select">
+                                    <option>1 Guest</option>
+                                    <option>2 Guests</option>
+                                    <option>3 Guests</option>
+                                    <option>4 Guests</option>
+                                </select>
+                            </div>
+                            <button class="btn hdetail-btn-primary w-100">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="hdetail-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <h2 class="hdetail-section-title hdetail-animate-on-scroll">Guest Reviews & Ratings</h2>
+                    
+                    <div class="hdetail-review-card hdetail-animate-on-scroll">
+                        <div class="hdetail-review-header">
+                            <div>
+                                <h6 class="hdetail-reviewer-name">Sarah M.</h6>
+                                <div class="hdetail-review-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p style="color: var(--hdetail-text-gray); margin-bottom: 0.5rem;">"Absolutely amazing experience! The staff was incredibly friendly and the ocean view from our room was breathtaking. Will definitely return!"</p>
+                        <small style="color: var(--hdetail-text-gray);">Stayed in March 2025</small>
+                    </div>
+
+                    <div class="hdetail-review-card hdetail-animate-on-scroll">
+                        <div class="hdetail-review-header">
+                            <div>
+                                <h6 class="hdetail-reviewer-name">John D.</h6>
+                                <div class="hdetail-review-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p style="color: var(--hdetail-text-gray); margin-bottom: 0.5rem;">"Great location and facilities. The pool area is fantastic and the breakfast buffet had excellent variety. Minor issue with room service timing."</p>
+                        <small style="color: var(--hdetail-text-gray);">Stayed in February 2025</small>
+                    </div>
+
+                    <div class="hdetail-review-card hdetail-animate-on-scroll">
+                        <div class="hdetail-review-header">
+                            <div>
+                                <h6 class="hdetail-reviewer-name">Maria L.</h6>
+                                <div class="hdetail-review-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p style="color: var(--hdetail-text-gray); margin-bottom: 0.5rem;">"Perfect honeymoon destination! The spa treatments were divine and the sunset dinners were unforgettable. Highly recommend!"</p>
+                        <small style="color: var(--hdetail-text-gray);">Stayed in January 2025</small>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="hdetail-rating-overview hdetail-animate-on-scroll">
+                        <div class="hdetail-overall-score">4.8</div>
+                        <div class="hdetail-review-stars" style="font-size: 1.5rem; margin-bottom: 0.5rem;">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p style="color: var(--hdetail-text-gray); margin-bottom: 0;">Based on 1,247 reviews</p>
+                        
+                        <div class="hdetail-rating-breakdown">
+                            <div class="hdetail-rating-row">
+                                <span>Cleanliness</span>
+                                <span style="color: #ffd700;">★★★★★ 4.9</span>
+                            </div>
+                            <div class="hdetail-rating-row">
+                                <span>Location</span>
+                                <span style="color: #ffd700;">★★★★★ 4.8</span>
+                            </div>
+                            <div class="hdetail-rating-row">
+                                <span>Staff</span>
+                                <span style="color: #ffd700;">★★★★★ 4.9</span>
+                            </div>
+                            <div class="hdetail-rating-row">
+                                <span>Value</span>
+                                <span style="color: #ffd700;">★★★★☆ 4.6</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hdetail-sidebar-card hdetail-animate-on-scroll">
+                        <div class="hdetail-card-header-custom">
+                            <h5>Awards & Certifications</h5>
+                        </div>
+                        <div class="hdetail-card-body-custom">
+                            <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
+                                <i class="fas fa-trophy" style="color: #ffd700; font-size: 1.2rem;"></i>
+                                <span>Travelers' Choice 2025</span>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
+                                <i class="fas fa-certificate" style="color: #16a34a; font-size: 1.2rem;"></i>
+                                <span>Green Key Certified</span>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 0.75rem;">
+                                <i class="fas fa-star" style="color: var(--hdetail-primary-color); font-size: 1.2rem;"></i>
+                                <span>AAA Five Diamond</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="hdetail-section hdetail-info-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h2 class="hdetail-section-title hdetail-animate-on-scroll">Location & Map</h2>
+                    <div class="hdetail-map-container hdetail-animate-on-scroll">
+                        <div style="text-align: center;">
+                            <i class="fas fa-map-marker-alt" style="font-size: 3rem; color: var(--hdetail-primary-color); margin-bottom: 1rem;"></i>
+                            <h4 style="color: var(--hdetail-text-dark); margin-bottom: 0.5rem;">Interactive Map</h4>
+                            <p>Click to view detailed location on Google Maps</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Policies Section -->
+    <section class="hdetail-section hdetail-policies-section">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 3rem;">
+                <h2 class="hdetail-section-title hdetail-animate-on-scroll">Hotel Policies & Information</h2>
+                <p class="hdetail-animate-on-scroll" style="font-size: 1.1rem; color: var(--hdetail-text-gray); max-width: 600px; margin: 0 auto;">Everything you need to know for a comfortable and enjoyable stay</p>
+            </div>
+            
+            <div class="hdetail-policy-grid">
+                <div class="hdetail-policy-card hdetail-animate-on-scroll">
+                    <h3 class="hdetail-policy-title">
+                        <i class="fas fa-clipboard-list"></i>
+                        Hotel Policies
+                    </h3>
+                    
+                    <div class="hdetail-policy-item">
+                        <h5><i class="fas fa-clock"></i>Check-in / Check-out</h5>
+                        <div class="hdetail-check-times">
+                            <div class="hdetail-check-time">
+                                <div class="hdetail-time-display">3:00 PM</div>
+                                <div class="hdetail-time-label">Check-in</div>
+                            </div>
+                            <div class="hdetail-check-time">
+                                <div class="hdetail-time-display">12:00 PM</div>
+                                <div class="hdetail-time-label">Check-out</div>
+                            </div>
+                        </div>
+                        <p style="color: var(--hdetail-text-gray);"><span style="color: var(--hdetail-accent-color); font-weight: 600;">Early check-in:</span> Subject to availability</p>
+                    </div>
+                    
+                    <div class="hdetail-policy-item">
+                        <h5><i class="fas fa-home"></i>House Rules</h5>
+                        <ul style="list-style: none; margin: 0; padding: 0;">
+                            <li style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem; color: var(--hdetail-text-gray);"><i class="fas fa-smoking-ban" style="color: var(--hdetail-primary-color);"></i>No smoking in rooms (smoking areas available)</li>
+                            <li style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem; color: var(--hdetail-text-gray);"><i class="fas fa-paw" style="color: var(--hdetail-primary-color);"></i>Pets allowed (additional fee applies)</li>
+                            <li style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem; color: var(--hdetail-text-gray);"><i class="fas fa-shield-alt" style="color: var(--hdetail-primary-color);"></i>Security deposit required at check-in</li>
+                            <li style="display: flex; align-items: center; gap: 0.5rem; color: var(--hdetail-text-gray);"><i class="fas fa-moon" style="color: var(--hdetail-primary-color);"></i>Quiet hours: 10:00 PM - 7:00 AM</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="hdetail-policy-item">
+                        <h5><i class="fas fa-calendar-times"></i>Cancellation Policy</h5>
+                        <p style="color: var(--hdetail-text-gray);">Free cancellation up to <span style="color: var(--hdetail-accent-color); font-weight: 600;">48 hours</span> before check-in. Late cancellations and no-shows are subject to a one-night charge.</p>
+                    </div>
+                </div>
+                
+                <div class="hdetail-policy-card hdetail-animate-on-scroll">
+                    <h3 class="hdetail-policy-title">
+                        <i class="fas fa-info-circle"></i>
+                        Additional Information
+                    </h3>
+                    
+                    <div class="hdetail-policy-item">
+                        <h5><i class="fas fa-language"></i>Languages Spoken</h5>
+                        <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+                            <span style="background: linear-gradient(45deg, var(--hdetail-primary-color), var(--hdetail-primary-dark)); color: white; padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.9rem; font-weight: 500;">English</span>
+                            <span style="background: linear-gradient(45deg, var(--hdetail-primary-color), var(--hdetail-primary-dark)); color: white; padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.9rem; font-weight: 500;">French</span>
+                            <span style="background: linear-gradient(45deg, var(--hdetail-primary-color), var(--hdetail-primary-dark)); color: white; padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.9rem; font-weight: 500;">German</span>
+                            <span style="background: linear-gradient(45deg, var(--hdetail-primary-color), var(--hdetail-primary-dark)); color: white; padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.9rem; font-weight: 500;">Japanese</span>
+                        </div>
+                    </div>
+                    
+                    <div class="hdetail-policy-item">
+                        <h5><i class="fas fa-heart-pulse"></i>Health & Safety</h5>
+                        <ul style="list-style: none; margin: 0; padding: 0;">
+                            <li style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem; color: var(--hdetail-text-gray);"><i class="fas fa-shield-virus" style="color: var(--hdetail-primary-color);"></i>Enhanced cleaning protocols</li>
+                            <li style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem; color: var(--hdetail-text-gray);"><i class="fas fa-first-aid" style="color: var(--hdetail-primary-color);"></i>24/7 medical assistance available</li>
+                            <li style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem; color: var(--hdetail-text-gray);"><i class="fas fa-fire-extinguisher" style="color: var(--hdetail-primary-color);"></i>Advanced fire safety systems</li>
+                            <li style="display: flex; align-items: center; gap: 0.5rem; color: var(--hdetail-text-gray);"><i class="fas fa-video" style="color: var(--hdetail-primary-color);"></i>CCTV monitoring in common areas</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="hdetail-policy-item">
+                        <h5><i class="fas fa-universal-access"></i>Accessibility Features</h5>
+                        <div style="display: grid; gap: 0.75rem;">
+                            <div style="display: flex; align-items: center; padding: 0.75rem; background: var(--hdetail-white); border-radius: 8px; border: 1px solid var(--hdetail-border-light);">
+                                <i class="fas fa-wheelchair" style="margin-right: 1rem; color: var(--hdetail-primary-color); font-size: 1.2rem;"></i>
+                                <span style="color: var(--hdetail-text-gray);">Wheelchair accessible throughout the property</span>
+                            </div>
+                            <div style="display: flex; align-items: center; padding: 0.75rem; background: var(--hdetail-white); border-radius: 8px; border: 1px solid var(--hdetail-border-light);">
+                                <i class="fas fa-elevator" style="margin-right: 1rem; color: var(--hdetail-primary-color); font-size: 1.2rem;"></i>
+                                <span style="color: var(--hdetail-text-gray);">Elevator access to all floors</span>
+                            </div>
+                            <div style="display: flex; align-items: center; padding: 0.75rem; background: var(--hdetail-white); border-radius: 8px; border: 1px solid var(--hdetail-border-light);">
+                                <i class="fas fa-ear-deaf" style="margin-right: 1rem; color: var(--hdetail-primary-color); font-size: 1.2rem;"></i>
+                                <span style="color: var(--hdetail-text-gray);">Hearing loop system available</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="hdetail-section hdetail-contact-section">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 3rem; position: relative; z-index: 2;">
+                <h2 style="font-size: 2.75rem; font-weight: 700; color: white; margin-bottom: 1rem; text-shadow: 0 2px 4px rgba(0,0,0,0.3);">Contact & Support</h2>
+                <p style="font-size: 1.2rem; color: rgba(255, 255, 255, 0.9); max-width: 600px; margin: 0 auto;">We're here to help make your stay exceptional. Reach out to us anytime!</p>
+            </div>
+            
+            <div style="background: white; border-radius: 20px; padding: 3rem; box-shadow: var(--hdetail-shadow-xl); position: relative; z-index: 2;">
+                <div class="hdetail-contact-grid">
+                    <div class="hdetail-contact-card">
+                        <div class="hdetail-contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h5 class="hdetail-contact-title">Phone Support</h5>
+                        <p class="hdetail-contact-info">Speak directly with our friendly staff</p>
+                        <a href="tel:+960664-0101" style="color: var(--hdetail-primary-color); text-decoration: none; font-weight: 500;">
+                            <i class="fas fa-phone-alt me-2"></i>+960 664-0101
+                        </a>
+                    </div>
+                    
+                    <div class="hdetail-contact-card">
+                        <div class="hdetail-contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h5 class="hdetail-contact-title">Email Support</h5>
+                        <p class="hdetail-contact-info">Send us your questions anytime</p>
+                        <a href="mailto:info@seabreezemaldives.com" style="color: var(--hdetail-primary-color); text-decoration: none; font-weight: 500;">
+                            <i class="fas fa-paper-plane me-2"></i>Send Email
+                        </a>
+                    </div>
+                    
+                    <div class="hdetail-contact-card">
+                        <div class="hdetail-contact-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <h5 class="hdetail-contact-title">Live Chat</h5>
+                        <p class="hdetail-contact-info">Get instant help from our support team</p>
+                        <a href="bookatrip.html" class="btn hdetail-btn-accent">
+                            <i class="fas fa-comment-dots me-2"></i>Start Chat Now
+                        </a>
+                    </div>
+                </div>
+                
+                <div style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--hdetail-border-light);">
+                    <h4 style="text-align: center; margin-bottom: 1.5rem; color: var(--hdetail-primary-color); font-weight: 600;">Why Choose Our Support?</h4>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem;">
+                        <div style="display: flex; align-items: center; gap: 1rem; padding: 1rem; background: var(--hdetail-bg-light); border-radius: 12px;">
+                            <i class="fas fa-clock" style="color: var(--hdetail-primary-color); font-size: 1.5rem;"></i>
+                            <p style="margin: 0; color: var(--hdetail-text-gray);">24/7 availability for all your needs</p>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 1rem; padding: 1rem; background: var(--hdetail-bg-light); border-radius: 12px;">
+                            <i class="fas fa-language" style="color: var(--hdetail-primary-color); font-size: 1.5rem;"></i>
+                            <p style="margin: 0; color: var(--hdetail-text-gray);">Multi-language support available</p>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 1rem; padding: 1rem; background: var(--hdetail-bg-light); border-radius: 12px;">
+                            <i class="fas fa-headset" style="color: var(--hdetail-primary-color); font-size: 1.5rem;"></i>
+                            <p style="margin: 0; color: var(--hdetail-text-gray);">Professional and friendly staff</p>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 1rem; padding: 1rem; background: var(--hdetail-bg-light); border-radius: 12px;">
+                            <i class="fas fa-bolt" style="color: var(--hdetail-primary-color); font-size: 1.5rem;"></i>
+                            <p style="margin: 0; color: var(--hdetail-text-gray);">Quick response time guaranteed</p>
+                        </div>
+                    </div>
+                    
+                    <div style="background: linear-gradient(135deg, #e53e3e 0%, #c53030 100%); color: white; border-radius: 12px; padding: 1.5rem; text-align: center; margin-top: 2rem;">
+                        <h5 style="margin-bottom: 0.5rem; display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+                            <i class="fas fa-exclamation-triangle"></i>
+                            Emergency Contact
+                        </h5>
+                        <p style="margin: 0; opacity: 0.9;">For urgent matters outside business hours: <strong>+1234567890</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Action Buttons -->
+    <div class="hdetail-floating-actions">
+        <button class="hdetail-floating-btn hdetail-video-btn" data-bs-toggle="modal" data-bs-target="#hdetail-videoModal">
+            <i class="fas fa-play"></i>
+        </button>
+        <button class="hdetail-floating-btn hdetail-whatsapp-btn" onclick="window.open('https://wa.me/9606640101?text=Hello, I would like to inquire about Ocean Breeze Resort', '_blank')">
+            <i class="fab fa-whatsapp"></i>
+        </button>
+    </div>
+
+    <!-- Video Modal -->
+    <div class="modal fade" id="hdetail-videoModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Hotel Video Tour</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.youtube.com/embed/etdb8-v2enI" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Modal -->
+    <div class="modal fade" id="hdetail-galleryModal" tabindex="-1">
+        <div class="modal-dialog modal-xl">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Hotel Gallery</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-0">
+                    <div id="hdetail-galleryCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&h=600&fit=crop" class="d-block w-100" alt="Luxury Room">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=600&fit=crop" class="d-block w-100" alt="Hotel Lobby">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&h=600&fit=crop" class="d-block w-100" alt="Swimming Pool">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#hdetail-galleryCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#hdetail-galleryCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+</main>
+
+
+
+
+
+    <script>
+        // Set default dates
+        const today = new Date();
+        const tomorrow = new Date(today);
+        tomorrow.setDate(tomorrow.getDate() + 1);
+        
+        const checkinInputs = document.querySelectorAll('input[type="date"]');
+        if (checkinInputs.length >= 2) {
+            checkinInputs[0].value = today.toISOString().split('T')[0];
+            checkinInputs[1].value = tomorrow.toISOString().split('T')[0];
+        }
+
+        // Gallery click functionality
+        document.querySelectorAll('.hdetail-gallery-item').forEach(item => {
+            item.addEventListener('click', function() {
+                const modal = new bootstrap.Modal(document.getElementById('hdetail-galleryModal'));
+                modal.show();
+            });
+        });
+
+        // Booking functionality
+        document.querySelectorAll('.hdetail-btn-primary').forEach(btn => {
+            if (btn.textContent.includes('Book Now')) {
+                btn.addEventListener('click', function() {
+                    alert('Redirecting to secure booking page...');
+                });
+            }
+        });
+
+        // Room selection
+        document.querySelectorAll('.hdetail-btn-outline-primary').forEach(btn => {
+            if (btn.textContent.includes('Select')) {
+                btn.addEventListener('click', function() {
+                    this.textContent = 'Selected';
+                    this.classList.remove('hdetail-btn-outline-primary');
+                    this.classList.add('hdetail-btn-primary');
+                });
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if(target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for fade-in animation
+        document.querySelectorAll('.hdetail-animate-on-scroll').forEach(element => {
+            observer.observe(element);
+        });
+
+        // Add-ons price calculation
+        let basePrice = 299;
+        document.querySelectorAll('input[type="checkbox"]').forEach(checkbox => {
+            checkbox.addEventListener('change', function() {
+                let total = basePrice;
+                let addons = [];
+                
+                if(document.getElementById('hdetail-airport-transfer')?.checked) {
+                    total += 45;
+                    addons.push('Airport Transfer');
+                }
+                if(document.getElementById('hdetail-spa-package')?.checked) {
+                    total += 120;
+                    addons.push('Spa Package');
+                }
+                if(document.getElementById('hdetail-meal-plan')?.checked) {
+                    total += 89;
+                    addons.push('All-Inclusive Meals');
+                }
+                if(document.getElementById('hdetail-extra-bed')?.checked) {
+                    total += 35;
+                    addons.push('Extra Bed');
+                }
+                if(document.getElementById('hdetail-tours')?.checked) {
+                    total += 75;
+                    addons.push('Island Tours');
+                }
+                
+                // Update price displays
+                document.querySelectorAll('.hdetail-price-display').forEach(priceEl => {
+                    priceEl.innerHTML = `${total} <span class="hdetail-price-period">/night</span>`;
+                });
+                
+                if(addons.length > 0) {
+                    console.log(`Add-ons selected: ${addons.join(', ')} - New total: ${total}/night`);
+                }
+            });
+        });
+
+        // Chat button functionality
+        document.querySelectorAll('.hdetail-btn-accent').forEach(btn => {
+            if (btn.textContent.includes('Start Chat')) {
+                btn.addEventListener('click', function() {
+                    const originalText = this.innerHTML;
+                    this.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Connecting...';
+                    this.disabled = true;
+                    
+                    setTimeout(() => {
+                        this.innerHTML = originalText;
+                        this.disabled = false;
+                        alert('Chat feature would open here!');
+                    }, 2000);
+                });
+            }
+        });
+
+        // Map click functionality
+        document.querySelector('.hdetail-map-container')?.addEventListener('click', function() {
+            window.open('https://maps.google.com/?q=Maldives+Resort', '_blank');
+        });
+
+        // Hover effects for cards
+        document.querySelectorAll('.hdetail-room-card, .hdetail-contact-card, .hdetail-policy-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- FOOTER  -->
+<footer class="footer">
+    <div class="footer-wave"></div>
+    <div class="footer-container">
+        <div class="footer-content">
+            <div class="footer-section company-info">
+                <div class="logo">Sea Breeze Maldives</div>
+                <p>Discover the ultimate tropical paradise in the heart of the Maldives. Experience pristine beaches, crystal-clear waters, and world-class hospitality that will create memories to last a lifetime.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                    <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                    <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                    <a href="#" class="social-link" aria-label="YouTube">📺</a>
+                    <a href="#" class="social-link" aria-label="TripAdvisor">✈️</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Accommodations</a></li>
+                    <li><a href="#">Activities</a></li>
+                    <li><a href="#">Dining</a></li>
+                    <li><a href="#">Special Offers</a></li>
+                    <li><a href="#">Gallery</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Spa & Wellness</a></li>
+                    <li><a href="#">Water Sports</a></li>
+                    <li><a href="#">Island Excursions</a></li>
+                    <li><a href="#">Diving Center</a></li>
+                    <li><a href="#">Wedding Packages</a></li>
+                    <li><a href="#">Conference Facilities</a></li>
+                    <li><a href="#">Airport Transfers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Get in Touch</h3>
+                <div class="contact-item">
+                    <span class="icon">📍</span>
+                    <span>North Male Atoll<br>Maldives, 20026</span>
+                </div>
+                <div class="contact-item">
+                    <span class="icon">📞</span>
+                    <span>+960 664-0101</span>
+                </div>
+                <div class="contact-item">
+                    <span class="icon">✉️</span>
+                    <span>info@seabreeze.mv</span>
+                </div>
+                
+                <h3 style="margin-top: 30px; font-size: 16px;">Newsletter</h3>
+                <p style="color: rgba(255,255,255,0.8); font-size: 14px; margin-bottom: 15px;">Subscribe for exclusive offers</p>
+                <form class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Your email address" required>
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <div class="copyright">
+                    Copyright © 2025 <a href="#">Sea Breeze Maldives</a> Company. All rights reserved.
+                </div>
+                <ul class="footer-bottom-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                    <li><a href="#">Sitemap</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer>
+
+ <!-- END FOOTER  -->
+
+
+
+
+
+ 
+
+</body>
+<script src="js/seabreeze.js"></script>
+<script src="bootstrap/bootstrap.bundle.min.js"></script>
+
+<script>
+    // Fade out the preloader when the page is fully loaded
+    window.addEventListener('load', function () {
+      // small delay to show the animation; adjust or remove if you like
+      setTimeout(function(){
+        var el = document.getElementById('preloader');
+        if (el) el.classList.add('loaded');
+      }, 400);
+    });
+  </script>
+</html>

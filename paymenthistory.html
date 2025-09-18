@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="css/bootstrap.min.css" rel="stylesheet"> 
+    <link href="css/seabreeze.css" rel="stylesheet">
+    <link href="font-awesome/css/all.min.css" rel="stylesheet">
+    <script src="js/jquery.min.js"></script>
+    <title>Payment History</title>
+  
+ 
+</head>
+
+ 
+<body>
+
+        <!-- PRELOADER -->
+        <div class="js-preloader" id="preloader">
+            <div class="preloader-inner">
+              <div class="wave-loader">
+                <div class="wave wave1"></div>
+                <div class="wave wave2"></div>
+                <div class="wave wave3"></div>
+                <div class="brand">Sea Breeze Maldives</div>
+              </div>
+            </div>
+          </div>          
+        <!-- PRELOADER -->
+
+        <!-- HEADER  -->
+         
+         <!-- HEADER  -->
+         
+         <header class="header" id="header">
+            <div class="header-container">
+                <a href="#" class="logo">
+                    <img src="images/logo.png" alt="Company Logo">
+                </a>
+                
+                <nav>
+                    <ul class="nav-menu">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link active">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="mytrips.html" class="nav-link">My Bookings</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="myprofile.html" class="nav-link">Profile</a>
+                        </li> 
+                        <li class="nav-item">
+                            <a href="paymenthistory.html" class="nav-link">Payments</a>
+                        </li>
+                        <a href="index.html" class="cta-button">Logout </a>
+                    </ul>
+                    
+                   
+                </nav>
+                
+                <div class="mobile-toggle" id="mobile-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </header>
+    
+        <div class="mobile-menu" id="mobile-menu">
+            <ul class="mobile-menu-list">
+                <li class="mobile-menu-item">
+                    <a href="index.html" class="mobile-menu-link active">Home</a>
+                </li>
+                <li class="mobile-menu-item">
+                    <a href="mytrips.html" class="mobile-menu-link">My Bookings</a>
+                </li>
+                <li class="mobile-menu-item">
+                    <a href="myprofile.html" class="mobile-menu-link">Profile</a>
+                </li> 
+                <li class="mobile-menu-item">
+                    <a href="paymenthistory.html" class="mobile-menu-link">Payments</a>
+                </li>
+            </ul>
+            <div class="mobile-cta">
+                <a href="index.html" class="cta-button" style="display: block; text-align: center; margin-left: 0;">Logout</a>
+            </div>
+        </div>
+     
+             <!-- END HEADER  -->
+    
+ 
+         <!-- END HEADER  -->
+
+ 
+ 
+
+<main class="seabreeze-content">
+
+ 
+     <!-- Header Section -->
+     <section class="ph-header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <h1 class="fw-bold mb-2" id="ph-header-title">Payment History & Invoices</h1>
+                    <p class="mb-0 opacity-75" id="ph-header-subtitle">Manage your travel expenses and download receipts</p>
+                </div>
+                <div class="col-md-4 text-md-end">
+                    <i class="fas fa-credit-card fa-3x opacity-75" id="ph-header-icon"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Card -->
+    <section class="container my-4">
+        <div class="ph-profile-card p-4">
+            <div class="row align-items-center">
+                <div class="col-auto">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%230e7490'/%3E%3Ctext x='50' y='58' text-anchor='middle' fill='white' font-size='36' font-family='Arial'%3EJD%3C/text%3E%3C/svg%3E" alt="Profile" class="ph-avatar" id="ph-profile-avatar">
+                </div>
+                <div class="col">
+                    <h3 class="mb-1 fw-bold" id="ph-profile-name">John Doe</h3>
+                    <p class="text-muted mb-2" id="ph-profile-email">john.doe@email.com</p>
+                    <span class="badge bg-success" id="ph-profile-status">Premium Member</span>
+                </div>
+                <div class="col-auto">
+                    <button class="btn ph-btn-outline btn-sm" id="ph-edit-profile-btn">
+                        <i class="fas fa-edit me-1"></i>Edit Profile
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Cards -->
+    <section class="container mb-4">
+        <div class="row">
+            <div class="col-md-3 col-sm-6 mb-3">
+                <div class="ph-stats-card p-3">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h4 class="mb-0" id="ph-total-spent">$12,450</h4>
+                            <small class="opacity-75">Total Spent</small>
+                        </div>
+                        <i class="fas fa-dollar-sign fa-2x opacity-75"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 mb-3">
+                <div class="ph-stats-card p-3">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h4 class="mb-0" id="ph-total-trips">24</h4>
+                            <small class="opacity-75">Total Trips</small>
+                        </div>
+                        <i class="fas fa-suitcase fa-2x opacity-75"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 mb-3">
+                <div class="ph-stats-card p-3">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h4 class="mb-0" id="ph-pending-refunds">$0</h4>
+                            <small class="opacity-75">Pending Refunds</small>
+                        </div>
+                        <i class="fas fa-undo fa-2x opacity-75"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 mb-3">
+                <div class="ph-stats-card p-3">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h4 class="mb-0" id="ph-loyalty-points">15,670</h4>
+                            <small class="opacity-75">Loyalty Points</small>
+                        </div>
+                        <i class="fas fa-star fa-2x opacity-75"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters Section -->
+    <section class="container mb-4">
+        <div class="ph-filter-card p-4">
+            <div class="row g-3 align-items-end">
+                <div class="col-md-3">
+                    <label for="ph-filter-trip" class="form-label fw-semibold">Filter by Trip</label>
+                    <select class="form-select ph-form-control" id="ph-filter-trip">
+                        <option value="">All Trips</option>
+                        <option value="paris">Paris Getaway</option>
+                        <option value="tokyo">Tokyo Adventure</option>
+                        <option value="london">London Business</option>
+                        <option value="bali">Bali Vacation</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label for="ph-filter-date" class="form-label fw-semibold">Date Range</label>
+                    <select class="form-select ph-form-control" id="ph-filter-date">
+                        <option value="">All Time</option>
+                        <option value="month">Last Month</option>
+                        <option value="3months">Last 3 Months</option>
+                        <option value="year">Last Year</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label for="ph-filter-payment" class="form-label fw-semibold">Payment Method</label>
+                    <select class="form-select ph-form-control" id="ph-filter-payment">
+                        <option value="">All Methods</option>
+                        <option value="credit">Credit Card</option>
+                        <option value="paypal">PayPal</option>
+                        <option value="bank">Bank Transfer</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <button class="btn ph-btn-primary w-100" id="ph-apply-filters">
+                        <i class="fas fa-filter me-1"></i>Apply Filters
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment History -->
+    <section class="container mb-5">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="fw-bold" id="ph-section-title">Payment History</h2>
+            <button class="btn ph-btn-outline" id="ph-export-btn">
+                <i class="fas fa-download me-1"></i>Export All
+            </button>
+        </div>
+
+        <!-- Transaction List -->
+        <div id="ph-transaction-list">
+            <!-- Transaction 1 -->
+            <div class="ph-transaction-card p-4 mb-3" data-trip="paris" data-payment="credit" data-date="2024-03-15">
+                <div class="row align-items-center">
+                    <div class="col-md-2 col-sm-6 mb-3 mb-md-0">
+                        <div class="text-center">
+                            <div class="bg-light rounded p-3">
+                                <i class="fas fa-plane text-primary fa-2x mb-2"></i>
+                                <h6 class="mb-0 fw-semibold">Paris Getaway</h6>
+                                <small class="text-muted">Flight + Hotel</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6 mb-3 mb-md-0">
+                        <h5 class="mb-1 fw-bold">$2,890.00</h5>
+                        <p class="mb-1 text-muted">Transaction ID: #TXN-2024-001</p>
+                        <small class="text-muted">March 15, 2024</small>
+                    </div>
+                    <div class="col-md-2 col-sm-6 mb-3 mb-md-0">
+                        <span class="ph-status-badge ph-status-completed">Completed</span>
+                        <br><small class="text-muted mt-1">Credit Card</small>
+                    </div>
+                    <div class="col-md-3 col-sm-6 mb-3 mb-md-0">
+                        <div class="d-flex flex-column">
+                            <small class="text-muted">Departure: Apr 20, 2024</small>
+                            <small class="text-muted">Return: Apr 27, 2024</small>
+                        </div>
+                    </div>
+                    <div class="col-md-2 text-md-end">
+                        <button class="btn ph-btn-primary btn-sm mb-1 w-100" onclick="phShowInvoice('TXN-2024-001')">
+                            <i class="fas fa-receipt me-1"></i>Invoice
+                        </button>
+                        <button class="btn ph-btn-outline btn-sm w-100">
+                            <i class="fas fa-download me-1"></i>Download
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Transaction 2 -->
+            <div class="ph-transaction-card p-4 mb-3" data-trip="tokyo" data-payment="paypal" data-date="2024-02-10">
+                <div class="row align-items-center">
+                    <div class="col-md-2 col-sm-6 mb-3 mb-md-0">
+                        <div class="text-center">
+                            <div class="bg-light rounded p-3">
+                                <i class="fas fa-hotel text-warning fa-2x mb-2"></i>
+                                <h6 class="mb-0 fw-semibold">Tokyo Adventure</h6>
+                                <small class="text-muted">Hotel Only</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6 mb-3 mb-md-0">
+                        <h5 class="mb-1 fw-bold">$1,450.00</h5>
+                        <p class="mb-1 text-muted">Transaction ID: #TXN-2024-002</p>
+                        <small class="text-muted">February 10, 2024</small>
+                    </div>
+                    <div class="col-md-2 col-sm-6 mb-3 mb-md-0">
+                        <span class="ph-status-badge ph-status-completed">Completed</span>
+                        <br><small class="text-muted mt-1">PayPal</small>
+                    </div>
+                    <div class="col-md-3 col-sm-6 mb-3 mb-md-0">
+                        <div class="d-flex flex-column">
+                            <small class="text-muted">Check-in: Mar 10, 2024</small>
+                            <small class="text-muted">Check-out: Mar 17, 2024</small>
+                        </div>
+                    </div>
+                    <div class="col-md-2 text-md-end">
+                        <button class="btn ph-btn-primary btn-sm mb-1 w-100" onclick="phShowInvoice('TXN-2024-002')">
+                            <i class="fas fa-receipt me-1"></i>Invoice
+                        </button>
+                        <button class="btn ph-btn-outline btn-sm w-100">
+                            <i class="fas fa-download me-1"></i>Download
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Transaction 3 -->
+            <div class="ph-transaction-card p-4 mb-3" data-trip="london" data-payment="credit" data-date="2024-01-20">
+                <div class="row align-items-center">
+                    <div class="col-md-2 col-sm-6 mb-3 mb-md-0">
+                        <div class="text-center">
+                            <div class="bg-light rounded p-3">
+                                <i class="fas fa-briefcase text-info fa-2x mb-2"></i>
+                                <h6 class="mb-0 fw-semibold">London Business</h6>
+                                <small class="text-muted">Flight + Hotel</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6 mb-3 mb-md-0">
+                        <h5 class="mb-1 fw-bold">$850.00</h5>
+                        <p class="mb-1 text-muted">Transaction ID: #TXN-2024-003</p>
+                        <small class="text-muted">January 20, 2024</small>
+                    </div>
+                    <div class="col-md-2 col-sm-6 mb-3 mb-md-0">
+                        <span class="ph-status-badge ph-status-refunded">Refunded</span>
+                        <br><small class="text-muted mt-1">Credit Card</small>
+                    </div>
+                    <div class="col-md-3 col-sm-6 mb-3 mb-md-0">
+                        <div class="d-flex flex-column">
+                            <small class="text-muted">Cancelled Trip</small>
+                            <small class="text-muted">Refunded: Feb 1, 2024</small>
+                        </div>
+                    </div>
+                    <div class="col-md-2 text-md-end">
+                        <button class="btn ph-btn-primary btn-sm mb-1 w-100" onclick="phShowInvoice('TXN-2024-003')">
+                            <i class="fas fa-receipt me-1"></i>Invoice
+                        </button>
+                        <button class="btn btn-success btn-sm w-100">
+                            <i class="fas fa-check me-1"></i>Refunded
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Transaction 4 -->
+            <div class="ph-transaction-card p-4 mb-3" data-trip="bali" data-payment="bank" data-date="2023-12-05">
+                <div class="row align-items-center">
+                    <div class="col-md-2 col-sm-6 mb-3 mb-md-0">
+                        <div class="text-center">
+                            <div class="bg-light rounded p-3">
+                                <i class="fas fa-umbrella-beach text-success fa-2x mb-2"></i>
+                                <h6 class="mb-0 fw-semibold">Bali Vacation</h6>
+                                <small class="text-muted">Resort Package</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6 mb-3 mb-md-0">
+                        <h5 class="mb-1 fw-bold">$3,200.00</h5>
+                        <p class="mb-1 text-muted">Transaction ID: #TXN-2023-015</p>
+                        <small class="text-muted">December 5, 2023</small>
+                    </div>
+                    <div class="col-md-2 col-sm-6 mb-3 mb-md-0">
+                        <span class="ph-status-badge ph-status-disputed">Disputed</span>
+                        <br><small class="text-muted mt-1">Bank Transfer</small>
+                    </div>
+                    <div class="col-md-3 col-sm-6 mb-3 mb-md-0">
+                        <div class="d-flex flex-column">
+                            <small class="text-muted">Under Review</small>
+                            <small class="text-muted">Est. Resolution: Mar 1, 2024</small>
+                        </div>
+                    </div>
+                    <div class="col-md-2 text-md-end">
+                        <button class="btn ph-btn-primary btn-sm mb-1 w-100" onclick="phShowInvoice('TXN-2023-015')">
+                            <i class="fas fa-receipt me-1"></i>Invoice
+                        </button>
+                        <button class="btn btn-warning btn-sm w-100">
+                            <i class="fas fa-exclamation me-1"></i>Dispute
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pagination -->
+        <nav aria-label="Payment history pagination" class="mt-4">
+            <ul class="pagination justify-content-center" id="ph-pagination">
+                <li class="page-item disabled">
+                    <a class="page-link" href="#" tabindex="-1">Previous</a>
+                </li>
+                <li class="page-item active">
+                    <a class="page-link" href="#">1</a>
+                </li>
+                <li class="page-item">
+                    <a class="page-link" href="#">2</a>
+                </li>
+                <li class="page-item">
+                    <a class="page-link" href="#">3</a>
+                </li>
+                <li class="page-item">
+                    <a class="page-link" href="#">Next</a>
+                </li>
+            </ul>
+        </nav>
+    </section>
+
+    <!-- Invoice Modal -->
+    <div class="modal fade" id="ph-invoice-modal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content ph-invoice-modal">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        <i class="fas fa-receipt me-2"></i>Invoice Details
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row mb-4">
+                        <div class="col-md-6">
+                            <h6 class="fw-bold text-uppercase text-muted mb-3">Invoice Information</h6>
+                            <p class="mb-1"><strong>Invoice #:</strong> <span id="ph-invoice-number">INV-2024-001</span></p>
+                            <p class="mb-1"><strong>Transaction ID:</strong> <span id="ph-invoice-transaction">TXN-2024-001</span></p>
+                            <p class="mb-1"><strong>Issue Date:</strong> <span id="ph-invoice-date">March 15, 2024</span></p>
+                            <p class="mb-0"><strong>Status:</strong> <span id="ph-invoice-status" class="ph-status-badge ph-status-completed">Paid</span></p>
+                        </div>
+                        <div class="col-md-6">
+                            <h6 class="fw-bold text-uppercase text-muted mb-3">Billing Details</h6>
+                            <p class="mb-1"><strong>Customer:</strong> John Doe</p>
+                            <p class="mb-1"><strong>Email:</strong> john.doe@email.com</p>
+                            <p class="mb-1"><strong>Payment Method:</strong> <span id="ph-invoice-payment">Credit Card (****1234)</span></p>
+                            <p class="mb-0"><strong>Trip:</strong> <span id="ph-invoice-trip">Paris Getaway</span></p>
+                        </div>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="table table-borderless">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Description</th>
+                                    <th class="text-center">Qty</th>
+                                    <th class="text-end">Unit Price</th>
+                                    <th class="text-end">Total</th>
+                                </tr>
+                            </thead>
+                            <tbody id="ph-invoice-items">
+                                <tr>
+                                    <td>Round-trip Flight to Paris</td>
+                                    <td class="text-center">2</td>
+                                    <td class="text-end">$650.00</td>
+                                    <td class="text-end">$1,300.00</td>
+                                </tr>
+                                <tr>
+                                    <td>Hotel Accommodation (7 nights)</td>
+                                    <td class="text-center">1</td>
+                                    <td class="text-end">$1,400.00</td>
+                                    <td class="text-end">$1,400.00</td>
+                                </tr>
+                                <tr>
+                                    <td>Travel Insurance</td>
+                                    <td class="text-center">2</td>
+                                    <td class="text-end">$45.00</td>
+                                    <td class="text-end">$90.00</td>
+                                </tr>
+                                <tr>
+                                    <td>Airport Transfer</td>
+                                    <td class="text-center">1</td>
+                                    <td class="text-end">$100.00</td>
+                                    <td class="text-end">$100.00</td>
+                                </tr>
+                            </tbody>
+                            <tfoot>
+                                <tr class="table-light">
+                                    <th colspan="3" class="text-end">Subtotal:</th>
+                                    <th class="text-end">$2,890.00</th>
+                                </tr>
+                                <tr class="table-light">
+                                    <th colspan="3" class="text-end">Tax (0%):</th>
+                                    <th class="text-end">$0.00</th>
+                                </tr>
+                                <tr class="table-dark">
+                                    <th colspan="3" class="text-end">Total:</th>
+                                    <th class="text-end" id="ph-invoice-total">$2,890.00</th>
+                                </tr>
+                            </tfoot>
+                        </table>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn ph-btn-outline" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn ph-btn-primary" id="ph-download-invoice">
+                        <i class="fas fa-download me-1"></i>Download PDF
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+ 
+    <script>
+        // Filter functionality
+        document.getElementById('ph-apply-filters').addEventListener('click', function() {
+            const tripFilter = document.getElementById('ph-filter-trip').value;
+            const dateFilter = document.getElementById('ph-filter-date').value;
+            const paymentFilter = document.getElementById('ph-filter-payment').value;
+            
+            const transactions = document.querySelectorAll('#ph-transaction-list .ph-transaction-card');
+            
+            transactions.forEach(transaction => {
+                let show = true;
+                
+                // Filter by trip
+                if (tripFilter && !transaction.dataset.trip.includes(tripFilter)) {
+                    show = false;
+                }
+                
+                // Filter by payment method
+                if (paymentFilter && !transaction.dataset.payment.includes(paymentFilter)) {
+                    show = false;
+                }
+                
+                // Show/hide transaction
+                transaction.style.display = show ? 'block' : 'none';
+            });
+            
+            // Show filter applied message
+            const filterMessage = document.createElement('div');
+            filterMessage.className = 'alert alert-info alert-dismissible fade show mt-3';
+            filterMessage.innerHTML = `
+                <i class="fas fa-info-circle me-2"></i>
+                Filters applied successfully!
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            `;
+            document.querySelector('.ph-filter-card').appendChild(filterMessage);
+            
+            // Auto-remove message after 3 seconds
+            setTimeout(() => {
+                filterMessage.remove();
+            }, 3000);
+        });
+
+        // Export functionality
+        document.getElementById('ph-export-btn').addEventListener('click', function() {
+            alert('Export functionality would generate a CSV/PDF file with all transaction data.');
+        });
+
+        // Invoice modal functionality
+        function phShowInvoice(transactionId) {
+            // Sample data - in real app, this would fetch from backend
+            const invoiceData = {
+                'TXN-2024-001': {
+                    number: 'INV-2024-001',
+                    date: 'March 15, 2024',
+                    status: 'Paid',
+                    payment: 'Credit Card (****1234)',
+                    trip: 'Paris Getaway',
+                    total: '$2,890.00'
+                },
+                'TXN-2024-002': {
+                    number: 'INV-2024-002',
+                    date: 'February 10, 2024',
+                    status: 'Paid',
+                    payment: 'PayPal',
+                    trip: 'Tokyo Adventure',
+                    total: '$1,450.00'
+                },
+                'TXN-2024-003': {
+                    number: 'INV-2024-003',
+                    date: 'January 20, 2024',
+                    status: 'Refunded',
+                    payment: 'Credit Card (****5678)',
+                    trip: 'London Business',
+                    total: '$850.00'
+                },
+                'TXN-2023-015': {
+                    number: 'INV-2023-015',
+                    date: 'December 5, 2023',
+                    status: 'Disputed',
+                    payment: 'Bank Transfer',
+                    trip: 'Bali Vacation',
+                    total: '$3,200.00'
+                }
+            };
+            
+            const data = invoiceData[transactionId];
+            if (data) {
+                document.getElementById('ph-invoice-number').textContent = data.number;
+                document.getElementById('ph-invoice-transaction').textContent = transactionId;
+                document.getElementById('ph-invoice-date').textContent = data.date;
+                document.getElementById('ph-invoice-status').textContent = data.status;
+                document.getElementById('ph-invoice-payment').textContent = data.payment;
+                document.getElementById('ph-invoice-trip').textContent = data.trip;
+                document.getElementById('ph-invoice-total').textContent = data.total;
+                
+                // Show modal
+                const modal = new bootstrap.Modal(document.getElementById('ph-invoice-modal'));
+                modal.show();
+            }
+        }
+
+        // Download invoice functionality
+        document.getElementById('ph-download-invoice').addEventListener('click', function() {
+            alert('PDF download would start here. In a real application, this would generate and download a PDF invoice.');
+        });
+
+        // Add click handlers for transaction cards
+        document.querySelectorAll('.ph-transaction-card').forEach(card => {
+            card.addEventListener('click', function(e) {
+                if (!e.target.closest('button')) {
+                    // Add selection effect
+                    document.querySelectorAll('.ph-transaction-card').forEach(c => c.classList.remove('border-primary'));
+                    this.classList.add('border-primary');
+                }
+            });
+        });
+
+        // Mobile menu toggle
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add smooth scrolling
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- FOOTER  -->
+<footer class="footer">
+    <div class="footer-wave"></div>
+    <div class="footer-container">
+        <div class="footer-content">
+            <div class="footer-section company-info">
+                <div class="logo">Sea Breeze Maldives</div>
+                <p>Discover the ultimate tropical paradise in the heart of the Maldives. Experience pristine beaches, crystal-clear waters, and world-class hospitality that will create memories to last a lifetime.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                    <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                    <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                    <a href="#" class="social-link" aria-label="YouTube">📺</a>
+                    <a href="#" class="social-link" aria-label="TripAdvisor">✈️</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Accommodations</a></li>
+                    <li><a href="#">Activities</a></li>
+                    <li><a href="#">Dining</a></li>
+                    <li><a href="#">Special Offers</a></li>
+                    <li><a href="#">Gallery</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Spa & Wellness</a></li>
+                    <li><a href="#">Water Sports</a></li>
+                    <li><a href="#">Island Excursions</a></li>
+                    <li><a href="#">Diving Center</a></li>
+                    <li><a href="#">Wedding Packages</a></li>
+                    <li><a href="#">Conference Facilities</a></li>
+                    <li><a href="#">Airport Transfers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Get in Touch</h3>
+                <div class="contact-item">
+                    <span class="icon">📍</span>
+                    <span>North Male Atoll<br>Maldives, 20026</span>
+                </div>
+                <div class="contact-item">
+                    <span class="icon">📞</span>
+                    <span>+960 664-0101</span>
+                </div>
+                <div class="contact-item">
+                    <span class="icon">✉️</span>
+                    <span>info@seabreeze.mv</span>
+                </div>
+                
+                <h3 style="margin-top: 30px; font-size: 16px;">Newsletter</h3>
+                <p style="color: rgba(255,255,255,0.8); font-size: 14px; margin-bottom: 15px;">Subscribe for exclusive offers</p>
+                <form class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Your email address" required>
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <div class="copyright">
+                    Copyright © 2025 <a href="#">Sea Breeze Maldives</a> Company. All rights reserved.
+                </div>
+                <ul class="footer-bottom-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                    <li><a href="#">Sitemap</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer>
+
+ <!-- END FOOTER  -->
+
+
+
+
+
+ 
+
+</body>
+<script src="js/seabreeze.js"></script>
+<script src="bootstrap/bootstrap.bundle.min.js"></script>
+
+<script>
+    // Fade out the preloader when the page is fully loaded
+    window.addEventListener('load', function () {
+      // small delay to show the animation; adjust or remove if you like
+      setTimeout(function(){
+        var el = document.getElementById('preloader');
+        if (el) el.classList.add('loaded');
+      }, 400);
+    });
+  </script>
+</html>
